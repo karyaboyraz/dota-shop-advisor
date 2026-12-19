@@ -1,0 +1,914 @@
+{
+ "hero": "ursa",
+ "role": "Agility melee carry: single-target Fury Swipes, wants attack speed, lifesteal and health",
+ "runs": [
+  28,
+  8
+ ],
+ "items": {
+  "Daedalus": {
+   "acts": [
+    27,
+    58,
+    90
+   ],
+   "win": 0.64,
+   "lose": 0.62
+  },
+  "Watcher's Gaze": {
+   "acts": [
+    21,
+    38,
+    80
+   ],
+   "win": 0.32,
+   "lose": 0.12
+  },
+  "Aghanim's Scepter": {
+   "acts": [
+    33,
+    44,
+    78
+   ],
+   "win": 0.57,
+   "lose": 0.12
+  },
+  "Aghanim's Shard": {
+   "acts": [
+    56,
+    67,
+    77
+   ],
+   "win": 0.54,
+   "lose": 0.62
+  },
+  "Satanic": {
+   "acts": [
+    24,
+    46,
+    76
+   ],
+   "win": 0.43,
+   "lose": 0.25
+  },
+  "Treads of Ermacor": {
+   "acts": [
+    23,
+    48,
+    67
+   ],
+   "win": 0.21,
+   "lose": 0.25
+  },
+  "Sabatons of Mordiggian": {
+   "acts": [
+    15,
+    42,
+    63
+   ],
+   "win": 0.46,
+   "lose": 0.5
+  },
+  "Spell Prism": {
+   "acts": [
+    20,
+    29,
+    60
+   ],
+   "win": 0.14,
+   "lose": 0.12
+  },
+  "Ristul's Devotion": {
+   "acts": [
+    32,
+    38,
+    56
+   ],
+   "win": 0.21,
+   "lose": 0.12
+  },
+  "Sange and Yasha": {
+   "acts": [
+    26,
+    44,
+    56
+   ],
+   "win": 0.21,
+   "lose": 0.25
+  },
+  "Paladin Sword": {
+   "acts": [
+    21,
+    32,
+    55
+   ],
+   "win": 0.14,
+   "lose": 0.25
+  },
+  "Slippers of the Abyss": {
+   "acts": [
+    18,
+    32,
+    54
+   ],
+   "win": 0.07,
+   "lose": 0.25
+  },
+  "Battle Fury": {
+   "acts": [
+    33,
+    51,
+    53
+   ],
+   "win": 0.36,
+   "lose": 0.38
+  },
+  "Butterfly": {
+   "acts": [
+    17,
+    27,
+    53
+   ],
+   "win": 0.25,
+   "lose": 0.12
+  },
+  "Octarine Core": {
+   "acts": [
+    16,
+    27,
+    51
+   ],
+   "win": 0.07,
+   "lose": 0.0
+  },
+  "Demon Edge": {
+   "acts": [
+    34,
+    46,
+    50
+   ],
+   "win": 0.71,
+   "lose": 0.62
+  },
+  "Crystalys": {
+   "acts": [
+    52,
+    54,
+    48
+   ],
+   "win": 0.75,
+   "lose": 0.62
+  },
+  "Mjollnir": {
+   "acts": [
+    16,
+    30,
+    46
+   ],
+   "win": 0.04,
+   "lose": 0.12
+  },
+  "Wind Waker": {
+   "acts": [
+    12,
+    20,
+    45
+   ],
+   "win": 0.04,
+   "lose": 0.0
+  },
+  "Ogre Axe": {
+   "acts": [
+    48,
+    50,
+    44
+   ],
+   "win": 0.86,
+   "lose": 0.75
+  },
+  "Reaver": {
+   "acts": [
+    28,
+    35,
+    44
+   ],
+   "win": 0.54,
+   "lose": 0.38
+  },
+  "Staff of Wizardry": {
+   "acts": [
+    28,
+    33,
+    42
+   ],
+   "win": 0.57,
+   "lose": 0.12
+  },
+  "Blade of Alacrity": {
+   "acts": [
+    40,
+    46,
+    39
+   ],
+   "win": 0.71,
+   "lose": 0.38
+  },
+  "Point Booster": {
+   "acts": [
+    31,
+    34,
+    39
+   ],
+   "win": 0.5,
+   "lose": 0.12
+  },
+  "Claymore": {
+   "acts": [
+    51,
+    56,
+    38
+   ],
+   "win": 0.89,
+   "lose": 0.62
+  },
+  "Echo Sabre": {
+   "acts": [
+    31,
+    30,
+    38
+   ],
+   "win": 0.07,
+   "lose": 0.25
+  },
+  "Desolator": {
+   "acts": [
+    31,
+    47,
+    36
+   ],
+   "win": 0.32,
+   "lose": 0.5
+  },
+  "Power Treads": {
+   "acts": [
+    74,
+    37,
+    35
+   ],
+   "win": 0.32,
+   "lose": 0.25
+  },
+  "Helm of Iron Will": {
+   "acts": [
+    40,
+    57,
+    34
+   ],
+   "win": 0.61,
+   "lose": 0.5
+  },
+  "Moon Shard": {
+   "acts": [
+    18,
+    22,
+    34
+   ],
+   "win": 0.04,
+   "lose": 0.0
+  },
+  "Talisman of Evasion": {
+   "acts": [
+    30,
+    31,
+    34
+   ],
+   "win": 0.39,
+   "lose": 0.5
+  },
+  "Penta-Edged Sword": {
+   "acts": [
+    7,
+    14,
+    33
+   ],
+   "win": 0.11,
+   "lose": 0.12
+  },
+  "Vambrace": {
+   "acts": [
+    48,
+    38,
+    33
+   ],
+   "win": 0.29,
+   "lose": 0.38
+  },
+  "Eul's Scepter of Divinity": {
+   "acts": [
+    18,
+    24,
+    32
+   ],
+   "win": 0.11,
+   "lose": 0.0
+  },
+  "Sange": {
+   "acts": [
+    48,
+    40,
+    32
+   ],
+   "win": 0.43,
+   "lose": 0.62
+  },
+  "Swift Blink": {
+   "acts": [
+    6,
+    14,
+    32
+   ],
+   "win": 0.11,
+   "lose": 0.0
+  },
+  "Mask of Madness": {
+   "acts": [
+    49,
+    42,
+    31
+   ],
+   "win": 0.36,
+   "lose": 0.38
+  },
+  "Ultimate Orb": {
+   "acts": [
+    24,
+    26,
+    31
+   ],
+   "win": 0.21,
+   "lose": 0.12
+  },
+  "Vladmir's Offering": {
+   "acts": [
+    35,
+    32,
+    31
+   ],
+   "win": 0.25,
+   "lose": 0.38
+  },
+  "Eaglesong": {
+   "acts": [
+    24,
+    20,
+    30
+   ],
+   "win": 0.36,
+   "lose": 0.12
+  },
+  "Morbid Mask": {
+   "acts": [
+    74,
+    56,
+    30
+   ],
+   "win": 0.89,
+   "lose": 1.0
+  },
+  "Apex": {
+   "acts": [
+    6,
+    13,
+    28
+   ],
+   "win": 0.07,
+   "lose": 0.12
+  },
+  "Vindicator's Axe": {
+   "acts": [
+    7,
+    18,
+    28
+   ],
+   "win": 0.11,
+   "lose": 0.0
+  },
+  "Armlet of Mordiggian": {
+   "acts": [
+    32,
+    50,
+    27
+   ],
+   "win": 0.54,
+   "lose": 0.5
+  },
+  "Blink Dagger": {
+   "acts": [
+    21,
+    18,
+    26
+   ],
+   "win": 0.18,
+   "lose": 0.0
+  },
+  "Phase Boots": {
+   "acts": [
+    88,
+    53,
+    26
+   ],
+   "win": 0.64,
+   "lose": 0.75
+  },
+  "Splintmail": {
+   "acts": [
+    31,
+    29,
+    26
+   ],
+   "win": 0.21,
+   "lose": 0.12
+  },
+  "Voodoo Mask": {
+   "acts": [
+    21,
+    28,
+    26
+   ],
+   "win": 0.32,
+   "lose": 0.38
+  },
+  "Quickening Charm": {
+   "acts": [
+    31,
+    35,
+    25
+   ],
+   "win": 0.18,
+   "lose": 0.38
+  },
+  "Vampire Fangs": {
+   "acts": [
+    35,
+    32,
+    25
+   ],
+   "win": 0.14,
+   "lose": 0.25
+  },
+  "Void Stone": {
+   "acts": [
+    38,
+    39,
+    25
+   ],
+   "win": 0.64,
+   "lose": 0.88
+  },
+  "Eye of Skadi": {
+   "acts": [
+    8,
+    18,
+    24
+   ],
+   "win": 0.07,
+   "lose": 0.12
+  },
+  "Yasha": {
+   "acts": [
+    33,
+    44,
+    24
+   ],
+   "win": 0.32,
+   "lose": 0.25
+  },
+  "Perseverance": {
+   "acts": [
+    38,
+    42,
+    23
+   ],
+   "win": 0.54,
+   "lose": 0.88
+  },
+  "Quarterstaff": {
+   "acts": [
+    42,
+    40,
+    23
+   ],
+   "win": 0.61,
+   "lose": 0.5
+  },
+  "Broadsword": {
+   "acts": [
+    41,
+    47,
+    22
+   ],
+   "win": 0.5,
+   "lose": 0.88
+  },
+  "Buckler": {
+   "acts": [
+    31,
+    26,
+    22
+   ],
+   "win": 0.29,
+   "lose": 0.38
+  },
+  "Giant's Ring": {
+   "acts": [
+    10,
+    16,
+    22
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Harpoon": {
+   "acts": [
+    15,
+    18,
+    22
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Belt of Strength": {
+   "acts": [
+    50,
+    33,
+    20
+   ],
+   "win": 0.54,
+   "lose": 0.62
+  },
+  "Elven Tunic": {
+   "acts": [
+    7,
+    10,
+    20
+   ],
+   "win": 0.04,
+   "lose": 0.12
+  },
+  "Gloves of Haste": {
+   "acts": [
+    57,
+    44,
+    20
+   ],
+   "win": 0.86,
+   "lose": 0.75
+  },
+  "Hyperstone": {
+   "acts": [
+    34,
+    28,
+    20
+   ],
+   "win": 0.11,
+   "lose": 0.25
+  },
+  "Maelstrom": {
+   "acts": [
+    22,
+    22,
+    20
+   ],
+   "win": 0.07,
+   "lose": 0.12
+  },
+  "Mithril Hammer": {
+   "acts": [
+    42,
+    44,
+    20
+   ],
+   "win": 0.39,
+   "lose": 0.5
+  },
+  "Overwhelming Blink": {
+   "acts": [
+    6,
+    8,
+    20
+   ],
+   "win": 0.04,
+   "lose": 0.0
+  },
+  "Quelling Blade": {
+   "acts": [
+    42,
+    37,
+    20
+   ],
+   "win": 0.54,
+   "lose": 0.38
+  },
+  "Blades of Attack": {
+   "acts": [
+    72,
+    38,
+    19
+   ],
+   "win": 0.96,
+   "lose": 1.0
+  },
+  "Orb of Blight": {
+   "acts": [
+    43,
+    32,
+    19
+   ],
+   "win": 0.32,
+   "lose": 0.5
+  },
+  "Wind Lace": {
+   "acts": [
+    36,
+    24,
+    19
+   ],
+   "win": 0.21,
+   "lose": 0.25
+  },
+  "Broom Handle": {
+   "acts": [
+    37,
+    20,
+    18
+   ],
+   "win": 0.29,
+   "lose": 0.12
+  },
+  "Ring of Basilius": {
+   "acts": [
+    32,
+    21,
+    18
+   ],
+   "win": 0.25,
+   "lose": 0.38
+  },
+  "Band of Elvenskin": {
+   "acts": [
+    50,
+    30,
+    17
+   ],
+   "win": 0.54,
+   "lose": 0.38
+  },
+  "Prince's Knife": {
+   "acts": [
+    7,
+    12,
+    17
+   ],
+   "win": 0.04,
+   "lose": 0.12
+  },
+  "Sacred Relic": {
+   "acts": [
+    17,
+    18,
+    17
+   ],
+   "win": 0.11,
+   "lose": 0.12
+  },
+  "Assault Cuirass": {
+   "acts": [
+    4,
+    14,
+    16
+   ],
+   "win": 0.0,
+   "lose": 0.12
+  },
+  "Ring of Health": {
+   "acts": [
+    53,
+    39,
+    16
+   ],
+   "win": 0.54,
+   "lose": 0.88
+  },
+  "Wraith Band": {
+   "acts": [
+    45,
+    26,
+    16
+   ],
+   "win": 0.29,
+   "lose": 0.38
+  },
+  "Orb of Frost": {
+   "acts": [
+    18,
+    17,
+    15
+   ],
+   "win": 0.11,
+   "lose": 0.12
+  },
+  "Ring of Protection": {
+   "acts": [
+    30,
+    18,
+    15
+   ],
+   "win": 0.29,
+   "lose": 0.25
+  },
+  "Circlet": {
+   "acts": [
+    39,
+    24,
+    14
+   ],
+   "win": 0.32,
+   "lose": 0.38
+  },
+  "Falcon Blade": {
+   "acts": [
+    26,
+    25,
+    14
+   ],
+   "win": 0.18,
+   "lose": 0.12
+  },
+  "Pelt of the Old Wolf": {
+   "acts": [
+    17,
+    10,
+    14
+   ],
+   "win": 0.07,
+   "lose": 0.12
+  },
+  "Slippers of Agility": {
+   "acts": [
+    35,
+    22,
+    14
+   ],
+   "win": 0.29,
+   "lose": 0.38
+  },
+  "Dragon Lance": {
+   "acts": [
+    15,
+    18,
+    13
+   ],
+   "win": 0.04,
+   "lose": 0.0
+  },
+  "Chainmail": {
+   "acts": [
+    58,
+    29,
+    12
+   ],
+   "win": 0.64,
+   "lose": 0.75
+  },
+  "Robe of the Magi": {
+   "acts": [
+    25,
+    20,
+    12
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Orb of Venom": {
+   "acts": [
+    21,
+    18,
+    11
+   ],
+   "win": 0.04,
+   "lose": 0.12
+  },
+  "Fluffy Hat": {
+   "acts": [
+    29,
+    24,
+    9
+   ],
+   "win": 0.14,
+   "lose": 0.25
+  },
+  "Cloak": {
+   "acts": [
+    21,
+    13,
+    8
+   ],
+   "win": 0.04,
+   "lose": 0.12
+  },
+  "Gauntlets of Strength": {
+   "acts": [
+    29,
+    17,
+    8
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Mantle of Intelligence": {
+   "acts": [
+    18,
+    12,
+    8
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Boots of Speed": {
+   "acts": [
+    60,
+    4,
+    7
+   ],
+   "win": 1.0,
+   "lose": 1.0
+  },
+  "Bracer": {
+   "acts": [
+    30,
+    15,
+    6
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  },
+  "Sage's Mask": {
+   "acts": [
+    20,
+    20,
+    6
+   ],
+   "win": 0.11,
+   "lose": 0.12
+  },
+  "Consecrated Wraps": {
+   "acts": [
+    16,
+    8,
+    5
+   ],
+   "win": 0.0,
+   "lose": 0.0
+  }
+ },
+ "souvenirs": {
+  "Rampage Paws": 87,
+  "Sharp Shredders": 84,
+  "Bear Scout's Sash": 78,
+  "Yurnero's Katana": 73,
+  "Snowball from Cobalt": 70,
+  "Dirty Claws": 69,
+  "Side Gunner": 66,
+  "Nightsilver Glaive": 59,
+  "Spectral Prowlers": 55,
+  "Aziyog Scythe": 51,
+  "Aggron's Lucky Tibia": 49,
+  "Flightless Tachi": 48,
+  "Jaw of the Vile": 47,
+  "Axe": 46,
+  "Rigwarl's Backplate": 43,
+  "Shopkeeper's Favor": 43,
+  "Zaru'Kina Cape": 43,
+  "Azwraith's Spear": 42,
+  "Razzil's Midas Tonic": 40,
+  "Shadow Priest's Chasuble": 39,
+  "Fishing Pole": 38,
+  "Claszureme Cloak": 35,
+  "Phoenix Ash": 32,
+  "Veil of Avernus": 30,
+  "Slyrak's Heart": 29,
+  "Keen Beacon": 28,
+  "Old Pebble": 28,
+  "Explosive Boots": 26,
+  "Strygwyr's Tooth": 25,
+  "Gummy Vitamin": 24,
+  "Ball of Light": 22,
+  "Admiral's Cutlass": 18,
+  "Oyo Malt Draught": 18,
+  "Unicycle": 7
+ },
+ "start_souvenirs": {},
+ "pairs": [],
+ "augments": [],
+ "npc": {}
+}

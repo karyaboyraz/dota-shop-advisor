@@ -1,0 +1,11 @@
+{
+  "_note": "First guess: attack / spell / tank / support. Change it to fit how you play.",
+  "legion_commander": "attack", "hoodwink": "spell", "muerta": "attack", "techies": "spell",
+  "kez": "attack", "venomancer": "spell", "largo": "support", "snapfire": "spell",
+  "mirana": "spell", "lina": "spell", "crystal_maiden": "spell", "sniper": "attack",
+  "shredder": "tank", "gyrocopter": "attack", "troll_warlord": "attack", "kunkka": "attack",
+  "dark_seer": "tank", "axe": "tank", "void_spirit": "spell", "invoker": "spell",
+  "marci": "attack", "arc_warden": "attack", "dazzle": "support", "spirit_breaker": "tank",
+  "ursa": "attack", "oracle": "support", "keeper_of_the_light": "spell", "windrunner": "attack",
+  "mars": "tank", "dawnbreaker": "tank", "bex": "spell"
+}

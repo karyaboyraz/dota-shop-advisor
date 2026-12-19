@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+run/
+*.key
+ai.url
+focus.txt
+gamedata.new/
+gamedata.old/
+gamedata.yeni/
+gamedata.eski/

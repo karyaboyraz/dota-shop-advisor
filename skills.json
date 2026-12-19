@@ -1,0 +1,1114 @@
+{
+ "source": "https://sweetdotahub.ru/balagan/ (18 Dec 2026 snapshot, 18.1M runs, all difficulties; 3 first points moved by the site's level-1 shares), used as https://sweetdotahub.ru/faq/#stats allows; bar order from the addon's hero files",
+ "heroes": {
+  "legion_commander": {
+   "bar": [
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_press_the_attack",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_gladiators_unite"
+   ],
+   "mirrors": {},
+   "order": [
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_gladiators_unite",
+    "legion_commander_overwhelming_odds_dc",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_moment_of_courage_dc",
+    "legion_commander_press_the_attack",
+    "legion_commander_press_the_attack",
+    "legion_commander_gladiators_unite",
+    "legion_commander_press_the_attack",
+    "legion_commander_press_the_attack",
+    "legion_commander_gladiators_unite"
+   ],
+   "first": {
+    "Bronze Legion Emblem": "legion_commander_overwhelming_odds_dc",
+    "Pyrebrand": "legion_commander_press_the_attack",
+    "Stonehall Gauntlet": "legion_commander_moment_of_courage_dc"
+   },
+   "ult_early": [
+    "Commander's Warhorn"
+   ],
+   "titles": {
+    "legion_commander_overwhelming_odds_dc": "Overwhelming Odds",
+    "legion_commander_press_the_attack": "Press The Attack",
+    "legion_commander_moment_of_courage_dc": "Moment of Courage",
+    "legion_commander_gladiators_unite": "Gladiators, Unite!"
+   }
+  },
+  "marci": {
+   "bar": [
+    "marci_grapple_dc",
+    "marci_companion_run",
+    "marci_bodyguard_dc",
+    "marci_unleash"
+   ],
+   "mirrors": {},
+   "order": [
+    "marci_bodyguard_dc",
+    "marci_companion_run",
+    "marci_bodyguard_dc",
+    "marci_companion_run",
+    "marci_bodyguard_dc",
+    "marci_unleash",
+    "marci_bodyguard_dc",
+    "marci_companion_run",
+    "marci_companion_run",
+    "marci_grapple_dc",
+    "marci_grapple_dc",
+    "marci_unleash",
+    "marci_grapple_dc",
+    "marci_grapple_dc",
+    "marci_unleash"
+   ],
+   "first": {
+    "Porter's Gauntlets": "marci_grapple_dc",
+    "Royal Escort Sash": "marci_bodyguard_dc",
+    "Springstep Boots": "marci_companion_run"
+   },
+   "ult_early": [
+    "Tempest Wraps"
+   ],
+   "titles": {
+    "marci_grapple_dc": "Dispose",
+    "marci_companion_run": "Rebound",
+    "marci_bodyguard_dc": "Bodyguard",
+    "marci_unleash": "Unleash"
+   }
+  },
+  "dark_seer": {
+   "bar": [
+    "dark_seer_vacuum_dc",
+    "dark_seer_ion_shell",
+    "dark_seer_surge_dc",
+    "dark_seer_wall_of_replica_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "dark_seer_ion_shell",
+    "dark_seer_vacuum_dc",
+    "dark_seer_ion_shell",
+    "dark_seer_vacuum_dc",
+    "dark_seer_ion_shell",
+    "dark_seer_wall_of_replica_dc",
+    "dark_seer_ion_shell",
+    "dark_seer_vacuum_dc",
+    "dark_seer_vacuum_dc",
+    "dark_seer_surge_dc",
+    "dark_seer_surge_dc",
+    "dark_seer_wall_of_replica_dc",
+    "dark_seer_surge_dc",
+    "dark_seer_surge_dc",
+    "dark_seer_wall_of_replica_dc"
+   ],
+   "first": {
+    "Ishkafel's Kaleidoscope": "dark_seer_ion_shell",
+    "Quantum Knuckles": "dark_seer_vacuum_dc"
+   },
+   "ult_early": [
+    "Pocket Mirror"
+   ],
+   "titles": {
+    "dark_seer_vacuum_dc": "Vacuum",
+    "dark_seer_ion_shell": "Ion Shell",
+    "dark_seer_surge_dc": "Surge",
+    "dark_seer_wall_of_replica_dc": "Wall of Replica"
+   }
+  },
+  "shredder": {
+   "bar": [
+    "shredder_whirling_death_dc",
+    "shredder_timber_chain_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_chakram"
+   ],
+   "mirrors": {},
+   "order": [
+    "shredder_whirling_death_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_whirling_death_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_whirling_death_dc",
+    "shredder_chakram",
+    "shredder_whirling_death_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_reactive_armor_dc",
+    "shredder_timber_chain_dc",
+    "shredder_timber_chain_dc",
+    "shredder_chakram",
+    "shredder_timber_chain_dc",
+    "shredder_timber_chain_dc",
+    "shredder_chakram"
+   ],
+   "first": {
+    "Barbed Plate": "shredder_reactive_armor_dc",
+    "Lifeline Chain": "shredder_timber_chain_dc"
+   },
+   "ult_early": [
+    "Barbed Plate",
+    "Warped Saw"
+   ],
+   "titles": {
+    "shredder_whirling_death_dc": "Whirling Death",
+    "shredder_timber_chain_dc": "Timber Chain",
+    "shredder_reactive_armor_dc": "Reactive Armor",
+    "shredder_chakram": "Chakram"
+   }
+  },
+  "venomancer": {
+   "bar": [
+    "venomancer_venomous_gale",
+    "venomancer_snakekiss",
+    "venomancer_plague_ward",
+    "venomancer_noxious_plague"
+   ],
+   "mirrors": {},
+   "order": [
+    "venomancer_plague_ward",
+    "venomancer_venomous_gale",
+    "venomancer_plague_ward",
+    "venomancer_venomous_gale",
+    "venomancer_plague_ward",
+    "venomancer_noxious_plague",
+    "venomancer_plague_ward",
+    "venomancer_venomous_gale",
+    "venomancer_venomous_gale",
+    "venomancer_snakekiss",
+    "venomancer_snakekiss",
+    "venomancer_noxious_plague",
+    "venomancer_snakekiss",
+    "venomancer_snakekiss",
+    "venomancer_noxious_plague"
+   ],
+   "first": {
+    "Miasma Fang": "venomancer_venomous_gale",
+    "Nesting Urn": "venomancer_plague_ward",
+    "Serpent Locket": "venomancer_snakekiss"
+   },
+   "ult_early": [
+    "Spiteblood Gland"
+   ],
+   "titles": {
+    "venomancer_venomous_gale": "Venomous Gale",
+    "venomancer_snakekiss": "Snakekiss",
+    "venomancer_plague_ward": "Plague Ward",
+    "venomancer_noxious_plague": "Noxious Plague"
+   }
+  },
+  "mirana": {
+   "bar": [
+    "mirana_starfall_dc",
+    "mirana_arrow",
+    "mirana_leap",
+    "mirana_solar_flare"
+   ],
+   "mirrors": {},
+   "order": [
+    "mirana_starfall_dc",
+    "mirana_leap",
+    "mirana_starfall_dc",
+    "mirana_leap",
+    "mirana_starfall_dc",
+    "mirana_solar_flare",
+    "mirana_starfall_dc",
+    "mirana_leap",
+    "mirana_leap",
+    "mirana_arrow",
+    "mirana_arrow",
+    "mirana_solar_flare",
+    "mirana_arrow",
+    "mirana_arrow",
+    "mirana_solar_flare"
+   ],
+   "first": {
+    "Moonlit Fletching": "mirana_arrow",
+    "Moonstrider Saddle": "mirana_leap",
+    "Starcaller's Sight": "mirana_starfall_dc"
+   },
+   "ult_early": [
+    "Sunburst Quiver"
+   ],
+   "titles": {
+    "mirana_starfall_dc": "Starstorm",
+    "mirana_arrow": "Sacred Arrow",
+    "mirana_leap": "Leap",
+    "mirana_solar_flare": "Solar Flare"
+   }
+  },
+  "hoodwink": {
+   "bar": [
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_scurry",
+    "hoodwink_sharpshooter"
+   ],
+   "mirrors": {},
+   "order": [
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_acorn_shot",
+    "hoodwink_sharpshooter",
+    "hoodwink_acorn_shot",
+    "hoodwink_bushwhack",
+    "hoodwink_bushwhack",
+    "hoodwink_scurry",
+    "hoodwink_scurry",
+    "hoodwink_sharpshooter",
+    "hoodwink_scurry",
+    "hoodwink_scurry",
+    "hoodwink_sharpshooter"
+   ],
+   "first": {
+    "Bandit's Net": "hoodwink_bushwhack",
+    "Seed Repeater": "hoodwink_acorn_shot"
+   },
+   "ult_early": [
+    "Squirrel Scope"
+   ],
+   "titles": {
+    "hoodwink_acorn_shot": "Acorn Shot",
+    "hoodwink_bushwhack": "Bushwhack",
+    "hoodwink_scurry": "Scurry",
+    "hoodwink_sharpshooter": "Sharpshooter"
+   }
+  },
+  "gyrocopter": {
+   "bar": [
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_homing_missile_dc",
+    "gyrocopter_flak_cannon",
+    "gyrocopter_call_down"
+   ],
+   "mirrors": {},
+   "order": [
+    "gyrocopter_flak_cannon",
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_flak_cannon",
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_flak_cannon",
+    "gyrocopter_call_down",
+    "gyrocopter_flak_cannon",
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_rocket_barrage_dc",
+    "gyrocopter_homing_missile_dc",
+    "gyrocopter_homing_missile_dc",
+    "gyrocopter_call_down",
+    "gyrocopter_homing_missile_dc",
+    "gyrocopter_homing_missile_dc",
+    "gyrocopter_call_down"
+   ],
+   "first": {
+    "Napalm Array": "gyrocopter_flak_cannon",
+    "Rocket Rig": "gyrocopter_rocket_barrage_dc",
+    "Wingman's Badge": "gyrocopter_rocket_barrage_dc"
+   },
+   "ult_early": [
+    "Wingman's Badge"
+   ],
+   "titles": {
+    "gyrocopter_rocket_barrage_dc": "Rocket Barrage",
+    "gyrocopter_homing_missile_dc": "Homing Missile",
+    "gyrocopter_flak_cannon": "Flak Cannon",
+    "gyrocopter_call_down": "Call Down"
+   }
+  },
+  "kunkka": {
+   "bar": [
+    "kunkka_torrent",
+    "kunkka_tidebringer",
+    "kunkka_x_marks_the_spot_dc",
+    "kunkka_ghostship"
+   ],
+   "mirrors": {},
+   "order": [
+    "kunkka_tidebringer",
+    "kunkka_torrent",
+    "kunkka_tidebringer",
+    "kunkka_torrent",
+    "kunkka_tidebringer",
+    "kunkka_ghostship",
+    "kunkka_tidebringer",
+    "kunkka_torrent",
+    "kunkka_torrent",
+    "kunkka_x_marks_the_spot_dc",
+    "kunkka_x_marks_the_spot_dc",
+    "kunkka_ghostship",
+    "kunkka_x_marks_the_spot_dc",
+    "kunkka_x_marks_the_spot_dc",
+    "kunkka_ghostship"
+   ],
+   "first": {
+    "Captain's Wheel": "kunkka_torrent",
+    "Claddish Cutlass": "kunkka_tidebringer",
+    "Sea Legs": "kunkka_torrent",
+    "Tiny Boat": "kunkka_torrent"
+   },
+   "ult_early": [
+    "Captain's Wheel",
+    "Tiny Boat"
+   ],
+   "titles": {
+    "kunkka_torrent": "Torrent",
+    "kunkka_tidebringer": "Tidebringer",
+    "kunkka_x_marks_the_spot_dc": "X Marks the Spot",
+    "kunkka_ghostship": "Ghostship"
+   }
+  },
+  "sniper": {
+   "bar": [
+    "sniper_shrapnel",
+    "sniper_headshot_dc",
+    "sniper_take_aim_dc",
+    "sniper_assassinate_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "sniper_shrapnel",
+    "sniper_headshot_dc",
+    "sniper_shrapnel",
+    "sniper_headshot_dc",
+    "sniper_shrapnel",
+    "sniper_assassinate_dc",
+    "sniper_shrapnel",
+    "sniper_headshot_dc",
+    "sniper_headshot_dc",
+    "sniper_take_aim_dc",
+    "sniper_take_aim_dc",
+    "sniper_assassinate_dc",
+    "sniper_take_aim_dc",
+    "sniper_take_aim_dc",
+    "sniper_assassinate_dc"
+   ],
+   "first": {
+    "Drum Magazine": "sniper_take_aim_dc",
+    "Flak Bombs": "sniper_shrapnel",
+    "Sawed-off Barrel": "sniper_headshot_dc"
+   },
+   "ult_early": [
+    "Training Scope"
+   ],
+   "titles": {
+    "sniper_shrapnel": "Shrapnel",
+    "sniper_headshot_dc": "Headshot",
+    "sniper_take_aim_dc": "Take Aim",
+    "sniper_assassinate_dc": "Assassinate"
+   }
+  },
+  "lina": {
+   "bar": [
+    "lina_dragon_slave_dc",
+    "lina_light_strike_array",
+    "lina_fiery_soul",
+    "lina_laguna_blade"
+   ],
+   "mirrors": {},
+   "order": [
+    "lina_dragon_slave_dc",
+    "lina_fiery_soul",
+    "lina_dragon_slave_dc",
+    "lina_fiery_soul",
+    "lina_dragon_slave_dc",
+    "lina_laguna_blade",
+    "lina_dragon_slave_dc",
+    "lina_fiery_soul",
+    "lina_fiery_soul",
+    "lina_light_strike_array",
+    "lina_light_strike_array",
+    "lina_laguna_blade",
+    "lina_light_strike_array",
+    "lina_light_strike_array",
+    "lina_laguna_blade"
+   ],
+   "first": {
+    "Brightest Core": "lina_light_strike_array",
+    "Smoldering Soul": "lina_fiery_soul"
+   },
+   "ult_early": [
+    "Splintered Bolt"
+   ],
+   "titles": {
+    "lina_dragon_slave_dc": "Dragon Slave",
+    "lina_light_strike_array": "Light Strike Array",
+    "lina_fiery_soul": "Fiery Soul",
+    "lina_laguna_blade": "Laguna Blade"
+   }
+  },
+  "techies": {
+   "bar": [
+    "techies_sticky_bomb",
+    "techies_reactive_tazer_dc",
+    "techies_suicide",
+    "techies_land_mines"
+   ],
+   "mirrors": {},
+   "order": [
+    "techies_sticky_bomb",
+    "techies_suicide",
+    "techies_sticky_bomb",
+    "techies_suicide",
+    "techies_sticky_bomb",
+    "techies_land_mines",
+    "techies_sticky_bomb",
+    "techies_suicide",
+    "techies_suicide",
+    "techies_reactive_tazer_dc",
+    "techies_reactive_tazer_dc",
+    "techies_land_mines",
+    "techies_reactive_tazer_dc",
+    "techies_reactive_tazer_dc",
+    "techies_land_mines"
+   ],
+   "first": {
+    "Cluster Charge": "techies_sticky_bomb",
+    "Medic Spring": "techies_suicide",
+    "Spare Coil": "techies_reactive_tazer_dc"
+   },
+   "ult_early": [
+    "Bombastic Ordnance"
+   ],
+   "titles": {
+    "techies_sticky_bomb": "Sticky Bomb",
+    "techies_reactive_tazer_dc": "Reactive Tazer",
+    "techies_suicide": "Blast Off!",
+    "techies_land_mines": "Proximity Mines"
+   }
+  },
+  "muerta": {
+   "bar": [
+    "muerta_dead_shot",
+    "muerta_the_calling",
+    "muerta_gunslinger",
+    "muerta_pierce_the_veil"
+   ],
+   "mirrors": {},
+   "order": [
+    "muerta_gunslinger",
+    "muerta_dead_shot",
+    "muerta_gunslinger",
+    "muerta_dead_shot",
+    "muerta_gunslinger",
+    "muerta_pierce_the_veil",
+    "muerta_gunslinger",
+    "muerta_dead_shot",
+    "muerta_dead_shot",
+    "muerta_the_calling",
+    "muerta_the_calling",
+    "muerta_pierce_the_veil",
+    "muerta_the_calling",
+    "muerta_the_calling",
+    "muerta_pierce_the_veil"
+   ],
+   "first": {
+    "Revenant Charm": "muerta_the_calling"
+   },
+   "ult_early": [
+    "Veilwalker's Shroud"
+   ],
+   "titles": {
+    "muerta_dead_shot": "Dead Shot",
+    "muerta_the_calling": "The Calling",
+    "muerta_gunslinger": "Gunslinger",
+    "muerta_pierce_the_veil": "Pierce the Veil"
+   }
+  },
+  "kez": {
+   "bar": [
+    "kez_echo_slash",
+    "kez_grappling_claw",
+    "kez_kazurai_katana",
+    "kez_raptor_dance"
+   ],
+   "mirrors": {},
+   "order": [
+    "kez_echo_slash",
+    "kez_kazurai_katana",
+    "kez_echo_slash",
+    "kez_kazurai_katana",
+    "kez_echo_slash",
+    "kez_raptor_dance",
+    "kez_echo_slash",
+    "kez_kazurai_katana",
+    "kez_kazurai_katana",
+    "kez_grappling_claw",
+    "kez_grappling_claw",
+    "kez_raptor_dance",
+    "kez_grappling_claw",
+    "kez_grappling_claw",
+    "kez_raptor_dance"
+   ],
+   "first": {
+    "Kraw's Old Faithful": "kez_grappling_claw",
+    "Resonant Uchigatana": "kez_echo_slash"
+   },
+   "ult_early": [
+    "Kraw's Old Faithful"
+   ],
+   "titles": {
+    "kez_echo_slash": "Echo Slash",
+    "kez_grappling_claw": "Grappling Claw",
+    "kez_kazurai_katana": "Kazurai Katana",
+    "kez_raptor_dance": "Raptor Dance"
+   }
+  },
+  "void_spirit": {
+   "bar": [
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_dissimilate",
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_astral_step"
+   ],
+   "mirrors": {},
+   "order": [
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_astral_step",
+    "void_spirit_resonant_pulse_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_aether_remnant_dc",
+    "void_spirit_dissimilate",
+    "void_spirit_dissimilate",
+    "void_spirit_astral_step",
+    "void_spirit_dissimilate",
+    "void_spirit_dissimilate",
+    "void_spirit_astral_step"
+   ],
+   "first": {
+    "Aether Echoes": "void_spirit_aether_remnant_dc",
+    "Reverberating Gloves": "void_spirit_resonant_pulse_dc"
+   },
+   "ult_early": [
+    "Aether Echoes",
+    "Dimensional Blade"
+   ],
+   "titles": {
+    "void_spirit_aether_remnant_dc": "Aether Remnant",
+    "void_spirit_dissimilate": "Dissimilate",
+    "void_spirit_resonant_pulse_dc": "Resonant Pulse",
+    "void_spirit_astral_step": "Astral Step"
+   }
+  },
+  "axe": {
+   "bar": [
+    "axe_berserkers_call_dc",
+    "axe_battle_hunger_dc",
+    "axe_counter_helix_dc",
+    "axe_culling_blade_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "axe_counter_helix_dc",
+    "axe_battle_hunger_dc",
+    "axe_counter_helix_dc",
+    "axe_battle_hunger_dc",
+    "axe_counter_helix_dc",
+    "axe_culling_blade_dc",
+    "axe_counter_helix_dc",
+    "axe_battle_hunger_dc",
+    "axe_battle_hunger_dc",
+    "axe_berserkers_call_dc",
+    "axe_berserkers_call_dc",
+    "axe_culling_blade_dc",
+    "axe_berserkers_call_dc",
+    "axe_berserkers_call_dc",
+    "axe_culling_blade_dc"
+   ],
+   "first": {
+    "Bloody Banner": "axe_counter_helix_dc",
+    "Bloody Stew": "axe_battle_hunger_dc",
+    "Raging Rotor": "axe_counter_helix_dc"
+   },
+   "ult_early": [],
+   "titles": {
+    "axe_berserkers_call_dc": "Berserker's Call",
+    "axe_battle_hunger_dc": "Battle Hunger",
+    "axe_counter_helix_dc": "Counter Helix",
+    "axe_culling_blade_dc": "Culling Blade"
+   }
+  },
+  "crystal_maiden": {
+   "bar": [
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_freezing_field_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_freezing_field_dc",
+    "crystal_maiden_crystal_nova",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_brilliance_aura_dc",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_freezing_field_dc",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_frostbite_dc",
+    "crystal_maiden_freezing_field_dc"
+   ],
+   "first": {
+    "Chilling Cane": "crystal_maiden_brilliance_aura_dc",
+    "Frostburn Skull": "crystal_maiden_frostbite_dc",
+    "Frosty Locket": "crystal_maiden_crystal_nova",
+    "Miniature Igloo": "crystal_maiden_frostbite_dc"
+   },
+   "ult_early": [
+    "Arctic Coat"
+   ],
+   "titles": {
+    "crystal_maiden_crystal_nova": "Crystal Nova",
+    "crystal_maiden_frostbite_dc": "Frostbite",
+    "crystal_maiden_brilliance_aura_dc": "Arcane Aura",
+    "crystal_maiden_freezing_field_dc": "Freezing Field"
+   }
+  },
+  "snapfire": {
+   "bar": [
+    "snapfire_scatterblast",
+    "snapfire_firesnap_cookie",
+    "snapfire_lil_shredder",
+    "snapfire_mortimer_kisses"
+   ],
+   "mirrors": {},
+   "order": [
+    "snapfire_scatterblast",
+    "snapfire_lil_shredder",
+    "snapfire_lil_shredder",
+    "snapfire_scatterblast",
+    "snapfire_lil_shredder",
+    "snapfire_mortimer_kisses",
+    "snapfire_lil_shredder",
+    "snapfire_scatterblast",
+    "snapfire_scatterblast",
+    "snapfire_firesnap_cookie",
+    "snapfire_firesnap_cookie",
+    "snapfire_mortimer_kisses",
+    "snapfire_firesnap_cookie",
+    "snapfire_firesnap_cookie",
+    "snapfire_mortimer_kisses"
+   ],
+   "first": {
+    "Autocannon": "snapfire_scatterblast",
+    "Dragon Shells": "snapfire_scatterblast",
+    "Spread Shooter": "snapfire_lil_shredder"
+   },
+   "ult_early": [
+    "Autocannon",
+    "Dragon Shells"
+   ],
+   "titles": {
+    "snapfire_scatterblast": "Scatterblast",
+    "snapfire_firesnap_cookie": "Firesnap Cookie",
+    "snapfire_lil_shredder": "Lil' Shredder",
+    "snapfire_mortimer_kisses": "Mortimer Kisses"
+   }
+  },
+  "oracle": {
+   "bar": [
+    "oracle_fortunes_end_dc",
+    "oracle_fates_edict_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_false_promise_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "oracle_fortunes_end_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_fates_edict_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_false_promise_dc",
+    "oracle_purifying_flames_dc",
+    "oracle_fates_edict_dc",
+    "oracle_fates_edict_dc",
+    "oracle_fates_edict_dc",
+    "oracle_fortunes_end_dc",
+    "oracle_false_promise_dc",
+    "oracle_fortunes_end_dc",
+    "oracle_fortunes_end_dc",
+    "oracle_false_promise_dc"
+   ],
+   "first": {
+    "Flameweaver's Spark": "oracle_purifying_flames_dc",
+    "Wheel of Fortune": "oracle_fortunes_end_dc"
+   },
+   "ult_early": [
+    "False Prophet's Manuscripts"
+   ],
+   "titles": {
+    "oracle_fortunes_end_dc": "Fortune's End",
+    "oracle_fates_edict_dc": "Fate's Edict",
+    "oracle_purifying_flames_dc": "Purifying Flames",
+    "oracle_false_promise_dc": "False Promise"
+   }
+  },
+  "troll_warlord": {
+   "bar": [
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_whirling_axes_melee",
+    "troll_warlord_fervor",
+    "troll_warlord_berserkers_rage",
+    "troll_warlord_battle_trance"
+   ],
+   "mirrors": {
+    "troll_warlord_whirling_axes_ranged": "troll_warlord_whirling_axes_melee"
+   },
+   "order": [
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_fervor",
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_fervor",
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_battle_trance",
+    "troll_warlord_whirling_axes_ranged",
+    "troll_warlord_fervor",
+    "troll_warlord_fervor",
+    "troll_warlord_berserkers_rage",
+    "troll_warlord_berserkers_rage",
+    "troll_warlord_battle_trance",
+    "troll_warlord_berserkers_rage",
+    "troll_warlord_berserkers_rage",
+    "troll_warlord_battle_trance"
+   ],
+   "first": {
+    "Berserker's Kit": "troll_warlord_whirling_axes_ranged",
+    "Rage Band": "troll_warlord_fervor"
+   },
+   "ult_early": [
+    "Hypnotic Salts"
+   ],
+   "titles": {
+    "troll_warlord_whirling_axes_ranged": "Whirling Axes (Ranged)",
+    "troll_warlord_whirling_axes_melee": "Whirling Axes (Melee)",
+    "troll_warlord_fervor": "Fervor",
+    "troll_warlord_berserkers_rage": "Berserker's Rage",
+    "troll_warlord_battle_trance": "Battle Trance"
+   }
+  },
+  "windrunner": {
+   "bar": [
+    "windrunner_shackleshot_dc",
+    "windrunner_powershot_dc",
+    "windrunner_windrun_dc",
+    "windrunner_focusfire_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "windrunner_powershot_dc",
+    "windrunner_windrun_dc",
+    "windrunner_powershot_dc",
+    "windrunner_windrun_dc",
+    "windrunner_powershot_dc",
+    "windrunner_focusfire_dc",
+    "windrunner_powershot_dc",
+    "windrunner_windrun_dc",
+    "windrunner_windrun_dc",
+    "windrunner_shackleshot_dc",
+    "windrunner_shackleshot_dc",
+    "windrunner_focusfire_dc",
+    "windrunner_shackleshot_dc",
+    "windrunner_shackleshot_dc",
+    "windrunner_focusfire_dc"
+   ],
+   "first": {
+    "Behemoth's Sinew": "windrunner_powershot_dc",
+    "Bladed Fletchettes": "windrunner_windrun_dc"
+   },
+   "ult_early": [],
+   "titles": {
+    "windrunner_shackleshot_dc": "Shackleshot",
+    "windrunner_powershot_dc": "Powershot",
+    "windrunner_windrun_dc": "Windrun",
+    "windrunner_focusfire_dc": "Focus Fire"
+   }
+  },
+  "keeper_of_the_light": {
+   "bar": [
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_blinding_light",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_spirit_form"
+   ],
+   "mirrors": {},
+   "order": [
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_spirit_form",
+    "keeper_of_the_light_illuminate",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_chakra_magic",
+    "keeper_of_the_light_blinding_light",
+    "keeper_of_the_light_blinding_light",
+    "keeper_of_the_light_spirit_form",
+    "keeper_of_the_light_blinding_light",
+    "keeper_of_the_light_blinding_light",
+    "keeper_of_the_light_spirit_form"
+   ],
+   "first": {
+    "Celestial Saddle": "keeper_of_the_light_illuminate"
+   },
+   "ult_early": [
+    "Wizard's Staff"
+   ],
+   "titles": {
+    "keeper_of_the_light_illuminate": "Illuminate",
+    "keeper_of_the_light_blinding_light": "Blinding Light",
+    "keeper_of_the_light_chakra_magic": "Chakra Magic",
+    "keeper_of_the_light_spirit_form": "Spirit Form"
+   }
+  },
+  "arc_warden": {
+   "bar": [
+    "arc_warden_flux_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_tempest_double_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_tempest_double_dc",
+    "arc_warden_spark_wraith_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_magnetic_field_dc",
+    "arc_warden_flux_dc",
+    "arc_warden_flux_dc",
+    "arc_warden_tempest_double_dc",
+    "arc_warden_flux_dc",
+    "arc_warden_flux_dc",
+    "arc_warden_tempest_double_dc"
+   ],
+   "first": {
+    "Blastfire Wraith": "arc_warden_spark_wraith_dc",
+    "Double Bubble": "arc_warden_magnetic_field_dc",
+    "Flux Capacitor": "arc_warden_flux_dc"
+   },
+   "ult_early": [
+    "Attunement Core"
+   ],
+   "titles": {
+    "arc_warden_flux_dc": "Flux",
+    "arc_warden_magnetic_field_dc": "Magnetic Field",
+    "arc_warden_spark_wraith_dc": "Spark Wraith",
+    "arc_warden_tempest_double_dc": "Tempest Double"
+   }
+  },
+  "dawnbreaker": {
+   "bar": [
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_luminosity_dc",
+    "dawnbreaker_solar_guardian"
+   ],
+   "mirrors": {},
+   "order": [
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_luminosity_dc",
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_luminosity_dc",
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_solar_guardian",
+    "dawnbreaker_fire_wreath",
+    "dawnbreaker_luminosity_dc",
+    "dawnbreaker_luminosity_dc",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_solar_guardian",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_celestial_hammer",
+    "dawnbreaker_solar_guardian"
+   ],
+   "first": {
+    "Pulsar Explosion": "dawnbreaker_celestial_hammer",
+    "Solar Battery": "dawnbreaker_luminosity_dc"
+   },
+   "ult_early": [
+    "Gleaming Hammer",
+    "Pulsar Explosion"
+   ],
+   "titles": {
+    "dawnbreaker_fire_wreath": "Starbreaker",
+    "dawnbreaker_celestial_hammer": "Celestial Hammer",
+    "dawnbreaker_luminosity_dc": "Luminosity",
+    "dawnbreaker_solar_guardian": "Solar Guardian"
+   }
+  },
+  "dazzle": {
+   "bar": [
+    "dazzle_poison_touch",
+    "dazzle_shallow_grave",
+    "dazzle_shadow_wave_dc",
+    "dazzle_nothl_projection_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "dazzle_shadow_wave_dc",
+    "dazzle_poison_touch",
+    "dazzle_shadow_wave_dc",
+    "dazzle_shallow_grave",
+    "dazzle_shadow_wave_dc",
+    "dazzle_nothl_projection_dc",
+    "dazzle_shadow_wave_dc",
+    "dazzle_poison_touch",
+    "dazzle_poison_touch",
+    "dazzle_poison_touch",
+    "dazzle_shallow_grave",
+    "dazzle_nothl_projection_dc",
+    "dazzle_shallow_grave",
+    "dazzle_shallow_grave",
+    "dazzle_nothl_projection_dc"
+   ],
+   "first": {
+    "Dezun Charm": "dazzle_shadow_wave_dc",
+    "Hexbloom Orchid": "dazzle_poison_touch"
+   },
+   "ult_early": [
+    "Nothl Sigil"
+   ],
+   "titles": {
+    "dazzle_poison_touch": "Poison Touch",
+    "dazzle_shallow_grave": "Shallow Grave",
+    "dazzle_shadow_wave_dc": "Shadow Wave",
+    "dazzle_nothl_projection_dc": "Nothl Projection"
+   }
+  },
+  "mars": {
+   "bar": [
+    "mars_spear_dc",
+    "mars_gods_rebuke_dc",
+    "mars_bulwark_dc",
+    "mars_arena_of_blood_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "mars_gods_rebuke_dc",
+    "mars_spear_dc",
+    "mars_gods_rebuke_dc",
+    "mars_spear_dc",
+    "mars_gods_rebuke_dc",
+    "mars_arena_of_blood_dc",
+    "mars_gods_rebuke_dc",
+    "mars_spear_dc",
+    "mars_spear_dc",
+    "mars_bulwark_dc",
+    "mars_bulwark_dc",
+    "mars_arena_of_blood_dc",
+    "mars_bulwark_dc",
+    "mars_bulwark_dc",
+    "mars_arena_of_blood_dc"
+   ],
+   "first": {
+    "Boomstick": "mars_spear_dc",
+    "Total Rebuke": "mars_gods_rebuke_dc"
+   },
+   "ult_early": [],
+   "titles": {
+    "mars_spear_dc": "Spear of Mars",
+    "mars_gods_rebuke_dc": "God's Rebuke",
+    "mars_bulwark_dc": "Bulwark",
+    "mars_arena_of_blood_dc": "Arena Of Blood"
+   }
+  },
+  "ursa": {
+   "bar": [
+    "ursa_earthshock",
+    "ursa_overpower",
+    "ursa_fury_swipes_dc",
+    "ursa_enrage"
+   ],
+   "mirrors": {},
+   "order": [
+    "ursa_earthshock",
+    "ursa_fury_swipes_dc",
+    "ursa_overpower",
+    "ursa_fury_swipes_dc",
+    "ursa_overpower",
+    "ursa_enrage",
+    "ursa_fury_swipes_dc",
+    "ursa_fury_swipes_dc",
+    "ursa_overpower",
+    "ursa_overpower",
+    "ursa_earthshock",
+    "ursa_enrage",
+    "ursa_earthshock",
+    "ursa_earthshock",
+    "ursa_enrage"
+   ],
+   "first": {
+    "Bear Scout's Sash": "ursa_fury_swipes_dc",
+    "Rampage Paws": "ursa_earthshock",
+    "Sharp Shredders": "ursa_overpower"
+   },
+   "ult_early": [
+    "Rampage Paws"
+   ],
+   "titles": {
+    "ursa_earthshock": "Earthshock",
+    "ursa_overpower": "Overpower",
+    "ursa_fury_swipes_dc": "Fury Swipes",
+    "ursa_enrage": "Enrage"
+   }
+  },
+  "spirit_breaker": {
+   "bar": [
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_bulldoze",
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_nether_strike_dc"
+   ],
+   "mirrors": {},
+   "order": [
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_nether_strike_dc",
+    "spirit_breaker_charge_of_darkness_dc",
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_greater_bash_dc",
+    "spirit_breaker_bulldoze",
+    "spirit_breaker_bulldoze",
+    "spirit_breaker_nether_strike_dc",
+    "spirit_breaker_bulldoze",
+    "spirit_breaker_bulldoze",
+    "spirit_breaker_nether_strike_dc"
+   ],
+   "first": {
+    "Frenzied Whistle": "spirit_breaker_charge_of_darkness_dc",
+    "Heavy Dice": "spirit_breaker_greater_bash_dc",
+    "Imperator's Regalia": "spirit_breaker_greater_bash_dc"
+   },
+   "ult_early": [
+    "Planeshifting Gauntlets"
+   ],
+   "titles": {
+    "spirit_breaker_charge_of_darkness_dc": "Charge of Darkness",
+    "spirit_breaker_bulldoze": "Bulldoze",
+    "spirit_breaker_greater_bash_dc": "Greater Bash",
+    "spirit_breaker_nether_strike_dc": "Nether Strike"
+   }
+  }
+ }
+}

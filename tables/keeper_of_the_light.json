@@ -1,0 +1,554 @@
+{
+ "hero": "keeper_of_the_light",
+ "role": "mana and cooldown support with Illuminate wave clear",
+ "items": {
+  "Octarine Core": {
+   "value": 86,
+   "early": 38
+  },
+  "Spell Prism": {
+   "value": 80,
+   "early": 31
+  },
+  "Trident": {
+   "value": 70,
+   "early": 20
+  },
+  "Wind Waker": {
+   "value": 69,
+   "early": 19
+  },
+  "Aghanim's Scepter": {
+   "value": 65,
+   "early": 37
+  },
+  "Ristul's Devotion": {
+   "value": 65,
+   "early": 42
+  },
+  "Boots of Bearing": {
+   "value": 60,
+   "early": 34
+  },
+  "Wand of the Brine": {
+   "value": 58,
+   "early": 23
+  },
+  "Timeless Relic": {
+   "value": 53,
+   "early": 26
+  },
+  "Trickster Cloak": {
+   "value": 53,
+   "early": 18
+  },
+  "Tranquil Boots": {
+   "value": 51,
+   "early": 58
+  },
+  "Soul Booster": {
+   "value": 50,
+   "early": 46
+  },
+  "Eul's Scepter of Divinity": {
+   "value": 49,
+   "early": 57
+  },
+  "Starforge": {
+   "value": 49,
+   "early": 17
+  },
+  "Bloodstone": {
+   "value": 47,
+   "early": 23
+  },
+  "Devil's Will": {
+   "value": 47,
+   "early": 10
+  },
+  "Telescope": {
+   "value": 44,
+   "early": 17
+  },
+  "Veil of Discord": {
+   "value": 43,
+   "early": 52
+  },
+  "Aghanim's Shard": {
+   "value": 42,
+   "early": 46
+  },
+  "Consecrated Wraps": {
+   "value": 42,
+   "early": 47
+  },
+  "Quickening Charm": {
+   "value": 42,
+   "early": 56
+  },
+  "Apex": {
+   "value": 41,
+   "early": 9
+  },
+  "Kaya and Sange": {
+   "value": 41,
+   "early": 40
+  },
+  "Sange and Yasha": {
+   "value": 41,
+   "early": 24
+  },
+  "Force Boots": {
+   "value": 40,
+   "early": 20
+  },
+  "Kaya": {
+   "value": 39,
+   "early": 52
+  },
+  "Yasha and Kaya": {
+   "value": 39,
+   "early": 40
+  },
+  "Arcane Blink": {
+   "value": 38,
+   "early": 11
+  },
+  "Guardian Greaves": {
+   "value": 38,
+   "early": 22
+  },
+  "Sange": {
+   "value": 38,
+   "early": 28
+  },
+  "Vladmir's Offering": {
+   "value": 38,
+   "early": 27
+  },
+  "Yasha": {
+   "value": 38,
+   "early": 19
+  },
+  "Vambrace": {
+   "value": 37,
+   "early": 41
+  },
+  "Arcane Boots": {
+   "value": 36,
+   "early": 52
+  },
+  "Arcanist's Armor": {
+   "value": 36,
+   "early": 8
+  },
+  "Tiara of Selemene": {
+   "value": 36,
+   "early": 44
+  },
+  "Ultimate Orb": {
+   "value": 36,
+   "early": 35
+  },
+  "Blink Dagger": {
+   "value": 35,
+   "early": 36
+  },
+  "Drum of Endurance": {
+   "value": 33,
+   "early": 34
+  },
+  "Mystic Staff": {
+   "value": 30,
+   "early": 38
+  },
+  "Pipe of Insight": {
+   "value": 30,
+   "early": 33
+  },
+  "Shiva's Guard": {
+   "value": 30,
+   "early": 15
+  },
+  "Solar Crest": {
+   "value": 30,
+   "early": 37
+  },
+  "Dagon": {
+   "value": 28,
+   "early": 24
+  },
+  "Meteor Hammer": {
+   "value": 28,
+   "early": 35
+  },
+  "Blade of Alacrity": {
+   "value": 27,
+   "early": 18
+  },
+  "Ogre Axe": {
+   "value": 27,
+   "early": 31
+  },
+  "Point Booster": {
+   "value": 27,
+   "early": 43
+  },
+  "Splintmail": {
+   "value": 27,
+   "early": 26
+  },
+  "Staff of Wizardry": {
+   "value": 27,
+   "early": 47
+  },
+  "Glimmer Cape": {
+   "value": 26,
+   "early": 35
+  },
+  "Ring of Tarrasque": {
+   "value": 26,
+   "early": 35
+  },
+  "Voodoo Mask": {
+   "value": 26,
+   "early": 32
+  },
+  "Perseverance": {
+   "value": 25,
+   "early": 36
+  },
+  "Radiance": {
+   "value": 25,
+   "early": 19
+  },
+  "Fairy's Trinket": {
+   "value": 23,
+   "early": 47
+  },
+  "Aether Lens": {
+   "value": 22,
+   "early": 36
+  },
+  "Gleipnir": {
+   "value": 22,
+   "early": 11
+  },
+  "Keen Optic": {
+   "value": 22,
+   "early": 35
+  },
+  "Energy Booster": {
+   "value": 21,
+   "early": 48
+  },
+  "Force Staff": {
+   "value": 21,
+   "early": 36
+  },
+  "Mekansm": {
+   "value": 21,
+   "early": 35
+  },
+  "Vitality Booster": {
+   "value": 21,
+   "early": 43
+  },
+  "Wind Lace": {
+   "value": 21,
+   "early": 36
+  },
+  "Black King Bar": {
+   "value": 20,
+   "early": 10
+  },
+  "Null Talisman": {
+   "value": 20,
+   "early": 39
+  },
+  "Ring of Regen": {
+   "value": 20,
+   "early": 37
+  },
+  "Rod of Atos": {
+   "value": 20,
+   "early": 28
+  },
+  "Void Stone": {
+   "value": 20,
+   "early": 46
+  },
+  "Robe of the Magi": {
+   "value": 18,
+   "early": 46
+  },
+  "Chasm Stone": {
+   "value": 17,
+   "early": 26
+  },
+  "Crown": {
+   "value": 17,
+   "early": 36
+  },
+  "Fluffy Hat": {
+   "value": 17,
+   "early": 35
+  },
+  "Pavise": {
+   "value": 17,
+   "early": 25
+  },
+  "Shawl": {
+   "value": 17,
+   "early": 22
+  },
+  "Crella's Crozier": {
+   "value": 16,
+   "early": 8
+  },
+  "Morbid Mask": {
+   "value": 16,
+   "early": 16
+  },
+  "Band of Elvenskin": {
+   "value": 15,
+   "early": 17
+  },
+  "Belt of Strength": {
+   "value": 15,
+   "early": 31
+  },
+  "Blades of Attack": {
+   "value": 15,
+   "early": 14
+  },
+  "Buckler": {
+   "value": 15,
+   "early": 25
+  },
+  "Ring of Basilius": {
+   "value": 15,
+   "early": 43
+  },
+  "Book of the Dead": {
+   "value": 14,
+   "early": 4
+  },
+  "Bracer": {
+   "value": 14,
+   "early": 29
+  },
+  "Headdress": {
+   "value": 14,
+   "early": 37
+  },
+  "Wizard Hat": {
+   "value": 14,
+   "early": 41
+  },
+  "Wraith Band": {
+   "value": 14,
+   "early": 13
+  },
+  "Platemail": {
+   "value": 13,
+   "early": 19
+  },
+  "Chainmail": {
+   "value": 12,
+   "early": 22
+  },
+  "Cloak": {
+   "value": 12,
+   "early": 20
+  },
+  "Mithril Hammer": {
+   "value": 12,
+   "early": 7
+  },
+  "Ring of Health": {
+   "value": 11,
+   "early": 41
+  },
+  "Shadow Amulet": {
+   "value": 11,
+   "early": 13
+  },
+  "Mantle of Intelligence": {
+   "value": 9,
+   "early": 43
+  },
+  "Sage's Mask": {
+   "value": 9,
+   "early": 39
+  },
+  "Circlet": {
+   "value": 8,
+   "early": 34
+  },
+  "Ghost Scepter": {
+   "value": 7,
+   "early": 7
+  },
+  "Ring of Protection": {
+   "value": 7,
+   "early": 22
+  },
+  "Gauntlets of Strength": {
+   "value": 6,
+   "early": 25
+  },
+  "Necronomicon": {
+   "value": 6,
+   "early": 17
+  },
+  "Paladin Sword": {
+   "value": 6,
+   "early": 3
+  },
+  "Slippers of Agility": {
+   "value": 6,
+   "early": 12
+  },
+  "Assault Cuirass": {
+   "value": 5,
+   "early": 2
+  },
+  "Boots of Speed": {
+   "value": 5,
+   "early": 5
+  },
+  "Crimson Guard": {
+   "value": 5,
+   "early": 18
+  },
+  "Eaglesong": {
+   "value": 5,
+   "early": 11
+  },
+  "Falcon Blade": {
+   "value": 5,
+   "early": 14
+  },
+  "Moon Shard": {
+   "value": 5,
+   "early": 3
+  },
+  "Overwhelming Blink": {
+   "value": 5,
+   "early": 2
+  },
+  "Reaver": {
+   "value": 5,
+   "early": 21
+  },
+  "Soul Ring": {
+   "value": 5,
+   "early": 14
+  },
+  "Swift Blink": {
+   "value": 5,
+   "early": 2
+  },
+  "Vampire Fangs": {
+   "value": 3,
+   "early": 21
+  }
+ },
+ "souvenirs": {
+  "Wizard's Staff": 94,
+  "Keen Beacon": 76,
+  "Aggron's Lucky Tibia": 71,
+  "Prayer Beads": 65,
+  "Circlet of the Omniscience": 64,
+  "Frostburn Skull": 60,
+  "Gorgon's Gem": 58,
+  "Celestial Saddle": 56,
+  "Staff of the Scion": 54,
+  "Sanctified Shroud": 51,
+  "Grand Magus Staff": 49,
+  "Voodoo Staff": 48,
+  "Ultimyr Hellchains": 46,
+  "Fundamental Threads": 34,
+  "Shopkeeper's Favor": 31,
+  "Claszureme Cloak": 29,
+  "Spectral Prowlers": 29,
+  "Bright Feather": 26,
+  "Calming Mask": 26,
+  "King's Pincer": 26,
+  "Lightning General's Hat": 26,
+  "Loomkeeper's Chausses": 26,
+  "Olympian Gauntlets": 26,
+  "Phoenix Ash": 26,
+  "Razzil's Midas Tonic": 26,
+  "Rune Cache": 26,
+  "Chaotic Sacrifice": 25,
+  "Explosive Boots": 20,
+  "Rizzrak's Saw": 15,
+  "Unicycle": 13,
+  "Ball of Light": 12,
+  "Shadow Priest's Chasuble": 12,
+  "Stormcrafter's Armor": 12,
+  "Veil of Avernus": 12
+ },
+ "augments": {
+  "Chakra Magic": {
+   "value": 94,
+   "best": [
+    "cooldown",
+    "mana restore",
+    "cooldown reduction"
+   ]
+  },
+  "Spirit Form": {
+   "value": 67,
+   "best": [
+    "cooldown",
+    "duration",
+    "illuminate heal"
+   ]
+  },
+  "Illuminate": {
+   "value": 57,
+   "best": [
+    "max damage",
+    "cooldown",
+    "range"
+   ]
+  },
+  "Blinding Light": {
+   "value": 57,
+   "best": [
+    "cooldown",
+    "duration",
+    "damage"
+   ]
+  },
+  "Bright Speed": {
+   "value": 38,
+   "best": [
+    "movement speed bonus"
+   ]
+  },
+  "Will-O-Wisp": {
+   "value": 13,
+   "best": [
+    "damage"
+   ]
+  }
+ },
+ "penalties": {
+  "strength": 50,
+  "agility": 15,
+  "intelligence": 70,
+  "all stats": 130,
+  "damage": 2,
+  "attack speed": 1,
+  "health": 3,
+  "mana": 2.5,
+  "spell amplification": 110,
+  "armor": 50,
+  "move speed": 8,
+  "shop item cost": 180
+ }
+}

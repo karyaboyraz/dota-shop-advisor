@@ -1,0 +1,33 @@
+# Checks INSTALL.bat and the overlay start on a clean Windows machine.
+name: install
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fake Steam with the Dota folder on a second drive (non-ASCII path on purpose)
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force C:\FakeSteam\steamapps, "D:\Games\Steam Kütüphanesi\steamapps\common\dota 2 beta\game\dota\cfg" | Out-Null
+          $vdf = "`"libraryfolders`"`n{`n `"0`" { `"path`" `"C:\\FakeSteam`" }`n `"1`" { `"path`" `"D:\\Games\\Steam Kütüphanesi`" }`n}"
+          [IO.File]::WriteAllText("C:\FakeSteam\steamapps\libraryfolders.vdf", $vdf)
+          New-Item -Force HKCU:\Software\Valve\Steam | Out-Null
+          Set-ItemProperty HKCU:\Software\Valve\Steam SteamPath "c:/fakesteam"
+      - name: INSTALL.bat
+        shell: cmd
+        run: call INSTALL.bat < nul
+      - name: Result
+        shell: powershell
+        run: |
+          if (-not (Test-Path "D:\Games\Steam Kütüphanesi\steamapps\common\dota 2 beta\game\dota\cfg\gamestate_integration\gamestate_integration_shopadvisor.cfg")) { throw "the Dota config was not copied" }
+          cmd /c START.bat
+          Start-Sleep 12
+          if (Test-Path run\crash.log) { Get-Content run\crash.log; throw "the overlay crashed" }
+          $body = '{"hero":{"name":"npc_dota_hero_lina"},"player":{"gold":600}}'
+          (Invoke-WebRequest -UseBasicParsing -Method Post -Body $body http://127.0.0.1:3911/).StatusCode
+          if (-not (Get-Process pythonw -ErrorAction SilentlyContinue)) { throw "the overlay is not running" }
+          Get-Process pythonw | Stop-Process

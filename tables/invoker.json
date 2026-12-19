@@ -1,0 +1,613 @@
+{
+ "hero": "invoker",
+ "role": "Hybrid Intelligence caster; orb levels raise every spell, many wins also attack from range",
+ "items": {
+  "Trident": {
+   "value": 82,
+   "early": 22
+  },
+  "Octarine Core": {
+   "value": 80,
+   "early": 46
+  },
+  "Spell Prism": {
+   "value": 77,
+   "early": 32
+  },
+  "Ballista": {
+   "value": 73,
+   "early": 24
+  },
+  "Wind Waker": {
+   "value": 72,
+   "early": 20
+  },
+  "Aghanim's Scepter": {
+   "value": 66,
+   "early": 48
+  },
+  "Aghanim's Shard": {
+   "value": 57,
+   "early": 52
+  },
+  "Bloodstone": {
+   "value": 54,
+   "early": 29
+  },
+  "Bloodthorn": {
+   "value": 53,
+   "early": 17
+  },
+  "Eul's Scepter of Divinity": {
+   "value": 53,
+   "early": 56
+  },
+  "Timeless Relic": {
+   "value": 51,
+   "early": 27
+  },
+  "Kaya and Sange": {
+   "value": 48,
+   "early": 30
+  },
+  "Sange and Yasha": {
+   "value": 48,
+   "early": 30
+  },
+  "Yasha and Kaya": {
+   "value": 48,
+   "early": 30
+  },
+  "Power Treads": {
+   "value": 47,
+   "early": 47
+  },
+  "Treads of Ermacor": {
+   "value": 47,
+   "early": 19
+  },
+  "Soul Booster": {
+   "value": 46,
+   "early": 50
+  },
+  "Kaya": {
+   "value": 44,
+   "early": 62
+  },
+  "Sange": {
+   "value": 44,
+   "early": 33
+  },
+  "Starforge": {
+   "value": 44,
+   "early": 16
+  },
+  "Yasha": {
+   "value": 44,
+   "early": 23
+  },
+  "Force Boots": {
+   "value": 42,
+   "early": 20
+  },
+  "Quickening Charm": {
+   "value": 42,
+   "early": 55
+  },
+  "Blink Dagger": {
+   "value": 40,
+   "early": 28
+  },
+  "Enchanted Quiver": {
+   "value": 40,
+   "early": 24
+  },
+  "Dragon Lance": {
+   "value": 39,
+   "early": 17
+  },
+  "Orchid Malevolence": {
+   "value": 36,
+   "early": 25
+  },
+  "Telescope": {
+   "value": 35,
+   "early": 14
+  },
+  "Ultimate Orb": {
+   "value": 35,
+   "early": 32
+  },
+  "Tiara of Selemene": {
+   "value": 34,
+   "early": 34
+  },
+  "Refresher Orb": {
+   "value": 32,
+   "early": 16
+  },
+  "Apex": {
+   "value": 31,
+   "early": 7
+  },
+  "Mystic Staff": {
+   "value": 31,
+   "early": 26
+  },
+  "Hurricane Pike": {
+   "value": 30,
+   "early": 15
+  },
+  "Veil of Discord": {
+   "value": 30,
+   "early": 47
+  },
+  "Book of the Dead": {
+   "value": 29,
+   "early": 8
+  },
+  "Dagon": {
+   "value": 29,
+   "early": 33
+  },
+  "Force Staff": {
+   "value": 29,
+   "early": 34
+  },
+  "Arcane Blink": {
+   "value": 28,
+   "early": 8
+  },
+  "Devil's Will": {
+   "value": 28,
+   "early": 6
+  },
+  "Oblivion Staff": {
+   "value": 28,
+   "early": 30
+  },
+  "Blade of Alacrity": {
+   "value": 27,
+   "early": 28
+  },
+  "Fairy's Trinket": {
+   "value": 27,
+   "early": 42
+  },
+  "Ogre Axe": {
+   "value": 27,
+   "early": 30
+  },
+  "Point Booster": {
+   "value": 27,
+   "early": 34
+  },
+  "Staff of Wizardry": {
+   "value": 27,
+   "early": 37
+  },
+  "Vambrace": {
+   "value": 26,
+   "early": 35
+  },
+  "Aether Lens": {
+   "value": 25,
+   "early": 35
+  },
+  "Meteor Hammer": {
+   "value": 25,
+   "early": 33
+  },
+  "Perseverance": {
+   "value": 25,
+   "early": 41
+  },
+  "Guardian Greaves": {
+   "value": 24,
+   "early": 21
+  },
+  "Paladin Sword": {
+   "value": 24,
+   "early": 11
+  },
+  "Shiva's Guard": {
+   "value": 24,
+   "early": 13
+  },
+  "Radiance": {
+   "value": 22,
+   "early": 17
+  },
+  "Void Stone": {
+   "value": 22,
+   "early": 33
+  },
+  "Arcane Boots": {
+   "value": 21,
+   "early": 51
+  },
+  "Boots of Bearing": {
+   "value": 21,
+   "early": 19
+  },
+  "Black King Bar": {
+   "value": 20,
+   "early": 19
+  },
+  "Ethereal Blade": {
+   "value": 20,
+   "early": 8
+  },
+  "Gloves of Haste": {
+   "value": 20,
+   "early": 21
+  },
+  "Robe of the Magi": {
+   "value": 20,
+   "early": 33
+  },
+  "Vitality Booster": {
+   "value": 20,
+   "early": 33
+  },
+  "Wind Lace": {
+   "value": 20,
+   "early": 34
+  },
+  "Energy Booster": {
+   "value": 19,
+   "early": 28
+  },
+  "Band of Elvenskin": {
+   "value": 18,
+   "early": 18
+  },
+  "Belt of Strength": {
+   "value": 18,
+   "early": 22
+  },
+  "Gleipnir": {
+   "value": 18,
+   "early": 9
+  },
+  "Broadsword": {
+   "value": 17,
+   "early": 18
+  },
+  "Moon Shard": {
+   "value": 17,
+   "early": 17
+  },
+  "Claymore": {
+   "value": 16,
+   "early": 17
+  },
+  "Consecrated Wraps": {
+   "value": 16,
+   "early": 26
+  },
+  "Crella's Crozier": {
+   "value": 16,
+   "early": 8
+  },
+  "Pipe of Insight": {
+   "value": 16,
+   "early": 16
+  },
+  "Caduceus": {
+   "value": 15,
+   "early": 6
+  },
+  "Phylactery": {
+   "value": 15,
+   "early": 30
+  },
+  "Keen Optic": {
+   "value": 14,
+   "early": 33
+  },
+  "Null Talisman": {
+   "value": 14,
+   "early": 50
+  },
+  "Ring of Tarrasque": {
+   "value": 14,
+   "early": 16
+  },
+  "Blitz Knuckles": {
+   "value": 13,
+   "early": 16
+  },
+  "Mekansm": {
+   "value": 13,
+   "early": 34
+  },
+  "Necronomicon": {
+   "value": 13,
+   "early": 18
+  },
+  "Vampire Fangs": {
+   "value": 13,
+   "early": 34
+  },
+  "Voodoo Mask": {
+   "value": 13,
+   "early": 23
+  },
+  "Fluffy Hat": {
+   "value": 12,
+   "early": 28
+  },
+  "Solar Crest": {
+   "value": 12,
+   "early": 17
+  },
+  "Crimson Guard": {
+   "value": 11,
+   "early": 7
+  },
+  "Crown": {
+   "value": 11,
+   "early": 26
+  },
+  "Mantle of Intelligence": {
+   "value": 11,
+   "early": 16
+  },
+  "Ring of Health": {
+   "value": 11,
+   "early": 24
+  },
+  "Sage's Mask": {
+   "value": 11,
+   "early": 23
+  },
+  "Wizard Hat": {
+   "value": 11,
+   "early": 21
+  },
+  "Bracer": {
+   "value": 10,
+   "early": 34
+  },
+  "Chasm Stone": {
+   "value": 10,
+   "early": 15
+  },
+  "Overwhelming Blink": {
+   "value": 10,
+   "early": 3
+  },
+  "Platemail": {
+   "value": 10,
+   "early": 13
+  },
+  "Rod of Atos": {
+   "value": 10,
+   "early": 26
+  },
+  "Splintmail": {
+   "value": 10,
+   "early": 13
+  },
+  "Wraith Band": {
+   "value": 10,
+   "early": 16
+  },
+  "Ring of Basilius": {
+   "value": 9,
+   "early": 35
+  },
+  "Vladmir's Offering": {
+   "value": 9,
+   "early": 16
+  },
+  "Assault Cuirass": {
+   "value": 8,
+   "early": 4
+  },
+  "Ghost Scepter": {
+   "value": 8,
+   "early": 14
+  },
+  "Mithril Hammer": {
+   "value": 8,
+   "early": 14
+  },
+  "Soul Ring": {
+   "value": 8,
+   "early": 17
+  },
+  "Diadem": {
+   "value": 7,
+   "early": 22
+  },
+  "Falcon Blade": {
+   "value": 7,
+   "early": 17
+  },
+  "Swift Blink": {
+   "value": 7,
+   "early": 2
+  },
+  "Chainmail": {
+   "value": 6,
+   "early": 15
+  },
+  "Circlet": {
+   "value": 6,
+   "early": 19
+  },
+  "Morbid Mask": {
+   "value": 6,
+   "early": 15
+  },
+  "Boots of Speed": {
+   "value": 5,
+   "early": 5
+  },
+  "Headdress": {
+   "value": 5,
+   "early": 17
+  },
+  "Eaglesong": {
+   "value": 4,
+   "early": 10
+  },
+  "Gauntlets of Strength": {
+   "value": 4,
+   "early": 11
+  },
+  "Reaver": {
+   "value": 4,
+   "early": 8
+  },
+  "Slippers of Agility": {
+   "value": 4,
+   "early": 10
+  }
+ },
+ "souvenirs": {
+  "Gaster's Focusing Lens": 79,
+  "Staff of the Scion": 77,
+  "Frostburn Skull": 72,
+  "Gorgon's Gem": 70,
+  "Aggron's Lucky Tibia": 69,
+  "Sol Apex Mirror": 66,
+  "Sadron's Fourfold Splinter": 64,
+  "Olympian Gauntlets": 62,
+  "Tarak's Triune Orb": 60,
+  "Buluphont's Aureal Halo": 58,
+  "Shopkeeper's Favor": 57,
+  "Ultimyr Hellchains": 55,
+  "Stormcrafter's Armor": 49,
+  "Nishai Totem": 46,
+  "Side Gunner": 44,
+  "Grand Magus Staff": 43,
+  "Phoenix Ash": 43,
+  "Lightning General's Hat": 42,
+  "Rune Cache": 40,
+  "Veil of Avernus": 40,
+  "Chaotic Sacrifice": 36,
+  "Razzil's Midas Tonic": 36,
+  "Bright Feather": 34,
+  "Strygwyr's Tooth": 34,
+  "Claszureme Cloak": 32,
+  "Skeletal Grimoire": 31,
+  "Explosive Boots": 28,
+  "Loomkeeper's Chausses": 20,
+  "Slom Whistle": 19,
+  "Aiushtha's Pendant": 17,
+  "Calming Mask": 15,
+  "Unicycle": 7
+ },
+ "augments": {
+  "Exort": {
+   "value": 94,
+   "best": [
+    "levels"
+   ]
+  },
+  "Wex": {
+   "value": 81,
+   "best": [
+    "levels"
+   ]
+  },
+  "Quas": {
+   "value": 75,
+   "best": [
+    "levels"
+   ]
+  },
+  "Sun Strike": {
+   "value": 45,
+   "best": [
+    "radius",
+    "damage (exort)",
+    "cooldown"
+   ]
+  },
+  "Tornado": {
+   "value": 41,
+   "best": [
+    "base damage",
+    "cooldown",
+    "travel distance (wex)"
+   ]
+  },
+  "E.M.P.": {
+   "value": 41,
+   "best": [
+    "cooldown",
+    "damage (wex)",
+    "mana per unit hit"
+   ]
+  },
+  "Chaos Meteor": {
+   "value": 39,
+   "best": [
+    "cooldown",
+    "contact damage (exort)",
+    "burn damage per second (exort)"
+   ]
+  },
+  "Cold Snap": {
+   "value": 37,
+   "best": [
+    "cooldown",
+    "freeze damage (quas)"
+   ]
+  },
+  "Ghost Walk": {
+   "value": 37,
+   "best": [
+    "self speed (wex)",
+    "health regeneration (quas)"
+   ]
+  },
+  "Ice Wall": {
+   "value": 32,
+   "best": [
+    "cooldown",
+    "damage per second (exort)"
+   ]
+  },
+  "Alacrity": {
+   "value": 31,
+   "best": [
+    "duration",
+    "bonus attack speed (wex)",
+    "bonus damage (exort)"
+   ]
+  },
+  "Forge Spirit": {
+   "value": 30,
+   "best": [
+    "damage (exort)",
+    "spirit count (exort)"
+   ]
+  },
+  "Deafening Blast": {
+   "value": 13,
+   "best": [
+    "cooldown",
+    "damage (exort)"
+   ]
+  }
+ },
+ "penalties": {
+  "strength": 52,
+  "agility": 26,
+  "intelligence": 58,
+  "all stats": 130,
+  "damage": 22,
+  "attack speed": 12,
+  "health": 2.5,
+  "mana": 1.8,
+  "spell amplification": 140,
+  "armor": 85,
+  "move speed": 9,
+  "shop item cost": 180
+ }
+}

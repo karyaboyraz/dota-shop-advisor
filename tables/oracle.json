@@ -1,0 +1,574 @@
+{
+ "hero": "oracle",
+ "role": "Intelligence healer; keeps the damage dealers alive with False Promise and Fate's Edict",
+ "items": {
+  "Octarine Core": {
+   "value": 97,
+   "early": 53
+  },
+  "Spell Prism": {
+   "value": 94,
+   "early": 40
+  },
+  "Aghanim's Shard": {
+   "value": 80,
+   "early": 76
+  },
+  "Aghanim's Scepter": {
+   "value": 75,
+   "early": 54
+  },
+  "Arcanist's Armor": {
+   "value": 75,
+   "early": 17
+  },
+  "Guardian Greaves": {
+   "value": 70,
+   "early": 50
+  },
+  "Wand of the Brine": {
+   "value": 60,
+   "early": 25
+  },
+  "Boots of Bearing": {
+   "value": 59,
+   "early": 43
+  },
+  "Trident": {
+   "value": 57,
+   "early": 17
+  },
+  "Wind Waker": {
+   "value": 57,
+   "early": 18
+  },
+  "Soul Booster": {
+   "value": 56,
+   "early": 54
+  },
+  "Eul's Scepter of Divinity": {
+   "value": 55,
+   "early": 52
+  },
+  "Force Boots": {
+   "value": 53,
+   "early": 25
+  },
+  "Quickening Charm": {
+   "value": 51,
+   "early": 60
+  },
+  "Trickster Cloak": {
+   "value": 49,
+   "early": 16
+  },
+  "Ristul's Devotion": {
+   "value": 47,
+   "early": 31
+  },
+  "Telescope": {
+   "value": 47,
+   "early": 18
+  },
+  "Book of the Dead": {
+   "value": 42,
+   "early": 14
+  },
+  "Pipe of Insight": {
+   "value": 42,
+   "early": 39
+  },
+  "Timeless Relic": {
+   "value": 42,
+   "early": 24
+  },
+  "Ultimate Orb": {
+   "value": 42,
+   "early": 34
+  },
+  "Tiara of Selemene": {
+   "value": 41,
+   "early": 42
+  },
+  "Consecrated Wraps": {
+   "value": 40,
+   "early": 47
+  },
+  "Mekansm": {
+   "value": 39,
+   "early": 55
+  },
+  "Arcane Boots": {
+   "value": 38,
+   "early": 67
+  },
+  "Arcane Blink": {
+   "value": 36,
+   "early": 10
+  },
+  "Caduceus": {
+   "value": 36,
+   "early": 14
+  },
+  "Glimmer Cape": {
+   "value": 34,
+   "early": 40
+  },
+  "Kaya": {
+   "value": 33,
+   "early": 50
+  },
+  "Kaya and Sange": {
+   "value": 33,
+   "early": 22
+  },
+  "Sange and Yasha": {
+   "value": 33,
+   "early": 21
+  },
+  "Yasha and Kaya": {
+   "value": 33,
+   "early": 22
+  },
+  "Devil's Will": {
+   "value": 32,
+   "early": 8
+  },
+  "Drum of Endurance": {
+   "value": 32,
+   "early": 42
+  },
+  "Blade of Alacrity": {
+   "value": 31,
+   "early": 19
+  },
+  "Ethereal Blade": {
+   "value": 31,
+   "early": 13
+  },
+  "Ogre Axe": {
+   "value": 31,
+   "early": 38
+  },
+  "Perseverance": {
+   "value": 31,
+   "early": 48
+  },
+  "Point Booster": {
+   "value": 31,
+   "early": 42
+  },
+  "Sange": {
+   "value": 31,
+   "early": 27
+  },
+  "Staff of Wizardry": {
+   "value": 31,
+   "early": 46
+  },
+  "Tranquil Boots": {
+   "value": 31,
+   "early": 48
+  },
+  "Yasha": {
+   "value": 31,
+   "early": 16
+  },
+  "Aether Lens": {
+   "value": 30,
+   "early": 41
+  },
+  "Force Staff": {
+   "value": 30,
+   "early": 41
+  },
+  "Apex": {
+   "value": 29,
+   "early": 7
+  },
+  "Shiva's Guard": {
+   "value": 29,
+   "early": 16
+  },
+  "Starforge": {
+   "value": 29,
+   "early": 9
+  },
+  "Buckler": {
+   "value": 28,
+   "early": 33
+  },
+  "Mystic Staff": {
+   "value": 27,
+   "early": 26
+  },
+  "Solar Crest": {
+   "value": 27,
+   "early": 38
+  },
+  "Crella's Crozier": {
+   "value": 25,
+   "early": 11
+  },
+  "Ring of Tarrasque": {
+   "value": 25,
+   "early": 33
+  },
+  "Keen Optic": {
+   "value": 24,
+   "early": 37
+  },
+  "Vitality Booster": {
+   "value": 24,
+   "early": 40
+  },
+  "Blink Dagger": {
+   "value": 23,
+   "early": 27
+  },
+  "Bloodstone": {
+   "value": 23,
+   "early": 12
+  },
+  "Energy Booster": {
+   "value": 23,
+   "early": 35
+  },
+  "Void Stone": {
+   "value": 23,
+   "early": 37
+  },
+  "Fairy's Trinket": {
+   "value": 22,
+   "early": 35
+  },
+  "Veil of Discord": {
+   "value": 21,
+   "early": 33
+  },
+  "Wind Lace": {
+   "value": 21,
+   "early": 35
+  },
+  "Phylactery": {
+   "value": 20,
+   "early": 33
+  },
+  "Necronomicon": {
+   "value": 19,
+   "early": 24
+  },
+  "Dagon": {
+   "value": 18,
+   "early": 26
+  },
+  "Khanda": {
+   "value": 18,
+   "early": 10
+  },
+  "Cloak": {
+   "value": 17,
+   "early": 29
+  },
+  "Chainmail": {
+   "value": 16,
+   "early": 28
+  },
+  "Crimson Guard": {
+   "value": 16,
+   "early": 16
+  },
+  "Crown": {
+   "value": 16,
+   "early": 29
+  },
+  "Headdress": {
+   "value": 16,
+   "early": 31
+  },
+  "Meteor Hammer": {
+   "value": 16,
+   "early": 25
+  },
+  "Ring of Basilius": {
+   "value": 16,
+   "early": 48
+  },
+  "Shawl": {
+   "value": 16,
+   "early": 23
+  },
+  "Crystalys": {
+   "value": 15,
+   "early": 9
+  },
+  "Pavise": {
+   "value": 15,
+   "early": 33
+  },
+  "Shadow Amulet": {
+   "value": 15,
+   "early": 12
+  },
+  "Vambrace": {
+   "value": 15,
+   "early": 31
+  },
+  "Wizard Hat": {
+   "value": 15,
+   "early": 30
+  },
+  "Ring of Health": {
+   "value": 14,
+   "early": 33
+  },
+  "Belt of Strength": {
+   "value": 13,
+   "early": 26
+  },
+  "Ghost Scepter": {
+   "value": 13,
+   "early": 16
+  },
+  "Overwhelming Blink": {
+   "value": 13,
+   "early": 4
+  },
+  "Robe of the Magi": {
+   "value": 13,
+   "early": 33
+  },
+  "Vladmir's Offering": {
+   "value": 13,
+   "early": 20
+  },
+  "Band of Elvenskin": {
+   "value": 12,
+   "early": 11
+  },
+  "Black King Bar": {
+   "value": 12,
+   "early": 8
+  },
+  "Chasm Stone": {
+   "value": 12,
+   "early": 19
+  },
+  "Fluffy Hat": {
+   "value": 12,
+   "early": 32
+  },
+  "Platemail": {
+   "value": 12,
+   "early": 20
+  },
+  "Ring of Regen": {
+   "value": 12,
+   "early": 24
+  },
+  "Splintmail": {
+   "value": 12,
+   "early": 20
+  },
+  "Assault Cuirass": {
+   "value": 11,
+   "early": 5
+  },
+  "Mantle of Intelligence": {
+   "value": 10,
+   "early": 18
+  },
+  "Sage's Mask": {
+   "value": 10,
+   "early": 27
+  },
+  "Diadem": {
+   "value": 9,
+   "early": 24
+  },
+  "Radiance": {
+   "value": 9,
+   "early": 5
+  },
+  "Voodoo Mask": {
+   "value": 9,
+   "early": 31
+  },
+  "Falcon Blade": {
+   "value": 8,
+   "early": 15
+  },
+  "Null Talisman": {
+   "value": 8,
+   "early": 42
+  },
+  "Paladin Sword": {
+   "value": 8,
+   "early": 4
+  },
+  "Soul Ring": {
+   "value": 8,
+   "early": 15
+  },
+  "Swift Blink": {
+   "value": 8,
+   "early": 2
+  },
+  "Claymore": {
+   "value": 7,
+   "early": 7
+  },
+  "Blades of Attack": {
+   "value": 6,
+   "early": 7
+  },
+  "Bracer": {
+   "value": 6,
+   "early": 31
+  },
+  "Moon Shard": {
+   "value": 6,
+   "early": 4
+  },
+  "Ring of Protection": {
+   "value": 6,
+   "early": 16
+  },
+  "Wraith Band": {
+   "value": 6,
+   "early": 14
+  },
+  "Boots of Speed": {
+   "value": 5,
+   "early": 5
+  },
+  "Mithril Hammer": {
+   "value": 5,
+   "early": 6
+  },
+  "Eaglesong": {
+   "value": 4,
+   "early": 5
+  },
+  "Reaver": {
+   "value": 4,
+   "early": 11
+  },
+  "Vampire Fangs": {
+   "value": 4,
+   "early": 26
+  },
+  "Circlet": {
+   "value": 3,
+   "early": 17
+  },
+  "Gauntlets of Strength": {
+   "value": 2,
+   "early": 13
+  },
+  "Morbid Mask": {
+   "value": 2,
+   "early": 8
+  },
+  "Slippers of Agility": {
+   "value": 2,
+   "early": 6
+  }
+ },
+ "souvenirs": {
+  "False Prophet's Manuscripts": 97,
+  "Keen Beacon": 84,
+  "Frogling Bell": 72,
+  "Circlet of the Omniscience": 67,
+  "Aggron's Lucky Tibia": 64,
+  "Fatespinner's Threads": 63,
+  "Flameweaver's Spark": 63,
+  "Fundamental Threads": 63,
+  "Staff of the Scion": 60,
+  "Shopkeeper's Favor": 58,
+  "Wheel of Fortune": 55,
+  "Frostburn Skull": 53,
+  "Gorgon's Gem": 52,
+  "Shadow Priest's Chasuble": 52,
+  "Ball of Light": 46,
+  "Stormcrafter's Armor": 46,
+  "Phoenix Ash": 43,
+  "Rune Cache": 43,
+  "Chaotic Sacrifice": 42,
+  "Grand Magus Staff": 42,
+  "Bright Feather": 38,
+  "Razzil's Midas Tonic": 38,
+  "Ultimyr Hellchains": 38,
+  "Voodoo Staff": 38,
+  "Veil of Avernus": 37,
+  "Claszureme Cloak": 34,
+  "Strygwyr's Tooth": 34,
+  "King's Pincer": 32,
+  "Rizzrak's Saw": 31,
+  "Lightning General's Hat": 28,
+  "Loomkeeper's Chausses": 20,
+  "Unicycle": 8
+ },
+ "augments": {
+  "Fate's Edict": {
+   "value": 94,
+   "best": [
+    "charge restore time",
+    "damage reduction",
+    "duration"
+   ]
+  },
+  "False Promise": {
+   "value": 94,
+   "best": [
+    "cooldown",
+    "duration",
+    "delayed heal amplification"
+   ]
+  },
+  "Purifying Flames": {
+   "value": 84,
+   "best": [
+    "cooldown",
+    "heal per second",
+    "damage"
+   ]
+  },
+  "Rain of Destiny": {
+   "value": 82,
+   "best": [
+    "cooldown",
+    "damage/heal per second",
+    "duration"
+   ]
+  },
+  "Fortune's End": {
+   "value": 76,
+   "best": [
+    "damage",
+    "cooldown",
+    "radius"
+   ]
+  },
+  "Diviner's Deck": {
+   "value": 75,
+   "best": [
+    "tarot card bonuses"
+   ]
+  }
+ },
+ "penalties": {
+  "strength": 54,
+  "agility": 14,
+  "intelligence": 50,
+  "all stats": 118,
+  "damage": 3,
+  "attack speed": 2,
+  "health": 2.6,
+  "mana": 1.6,
+  "spell amplification": 130,
+  "armor": 85,
+  "move speed": 9,
+  "shop item cost": 180
+ }
+}

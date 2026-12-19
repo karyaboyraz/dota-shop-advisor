@@ -1,0 +1,597 @@
+{
+ "hero": "void_spirit",
+ "role": "Universal melee hybrid: all stats feed attack damage (Intrinsic Edge), Astral Step applies attack items",
+ "items": {
+  "Trident": {
+   "value": 94,
+   "early": 25
+  },
+  "Treads of Ermacor": {
+   "value": 87,
+   "early": 37
+  },
+  "Daedalus": {
+   "value": 86,
+   "early": 39
+  },
+  "Octarine Core": {
+   "value": 76,
+   "early": 35
+  },
+  "Spell Prism": {
+   "value": 76,
+   "early": 33
+  },
+  "Aghanim's Scepter": {
+   "value": 64,
+   "early": 38
+  },
+  "Satanic": {
+   "value": 63,
+   "early": 29
+  },
+  "Parasma": {
+   "value": 62,
+   "early": 23
+  },
+  "Aghanim's Shard": {
+   "value": 56,
+   "early": 52
+  },
+  "Paladin Sword": {
+   "value": 56,
+   "early": 27
+  },
+  "Kaya and Sange": {
+   "value": 55,
+   "early": 21
+  },
+  "Sange and Yasha": {
+   "value": 55,
+   "early": 21
+  },
+  "Yasha and Kaya": {
+   "value": 55,
+   "early": 21
+  },
+  "Bloodstone": {
+   "value": 53,
+   "early": 27
+  },
+  "Apex": {
+   "value": 52,
+   "early": 14
+  },
+  "Kaya": {
+   "value": 50,
+   "early": 46
+  },
+  "Sange": {
+   "value": 50,
+   "early": 56
+  },
+  "Yasha": {
+   "value": 50,
+   "early": 53
+  },
+  "Vambrace": {
+   "value": 48,
+   "early": 57
+  },
+  "Crystalys": {
+   "value": 47,
+   "early": 47
+  },
+  "Power Treads": {
+   "value": 46,
+   "early": 88
+  },
+  "Soul Booster": {
+   "value": 44,
+   "early": 23
+  },
+  "Prince's Knife": {
+   "value": 43,
+   "early": 22
+  },
+  "Quickening Charm": {
+   "value": 42,
+   "early": 54
+  },
+  "Demon Edge": {
+   "value": 38,
+   "early": 35
+  },
+  "Mjollnir": {
+   "value": 38,
+   "early": 15
+  },
+  "Mage Slayer": {
+   "value": 37,
+   "early": 23
+  },
+  "Witch Blade": {
+   "value": 35,
+   "early": 21
+  },
+  "Butterfly": {
+   "value": 34,
+   "early": 17
+  },
+  "Timeless Relic": {
+   "value": 34,
+   "early": 18
+  },
+  "Ultimate Orb": {
+   "value": 34,
+   "early": 31
+  },
+  "Slippers of the Abyss": {
+   "value": 32,
+   "early": 12
+  },
+  "Tiara of Selemene": {
+   "value": 32,
+   "early": 26
+  },
+  "Vampire Fangs": {
+   "value": 31,
+   "early": 49
+  },
+  "Moon Shard": {
+   "value": 30,
+   "early": 17
+  },
+  "Ristul's Devotion": {
+   "value": 30,
+   "early": 20
+  },
+  "Reaver": {
+   "value": 29,
+   "early": 24
+  },
+  "Veil of Discord": {
+   "value": 29,
+   "early": 30
+  },
+  "Mystic Staff": {
+   "value": 28,
+   "early": 16
+  },
+  "Wand of the Brine": {
+   "value": 28,
+   "early": 11
+  },
+  "Point Booster": {
+   "value": 27,
+   "early": 32
+  },
+  "Blade of Alacrity": {
+   "value": 26,
+   "early": 32
+  },
+  "Claymore": {
+   "value": 26,
+   "early": 35
+  },
+  "Ogre Axe": {
+   "value": 26,
+   "early": 42
+  },
+  "Staff of Wizardry": {
+   "value": 26,
+   "early": 28
+  },
+  "Guardian Greaves": {
+   "value": 25,
+   "early": 15
+  },
+  "Morbid Mask": {
+   "value": 25,
+   "early": 48
+  },
+  "Perseverance": {
+   "value": 25,
+   "early": 37
+  },
+  "Phase Boots": {
+   "value": 25,
+   "early": 35
+  },
+  "Wind Waker": {
+   "value": 25,
+   "early": 7
+  },
+  "Bracer": {
+   "value": 23,
+   "early": 46
+  },
+  "Falcon Blade": {
+   "value": 23,
+   "early": 42
+  },
+  "Null Talisman": {
+   "value": 23,
+   "early": 32
+  },
+  "Wraith Band": {
+   "value": 23,
+   "early": 37
+  },
+  "Maelstrom": {
+   "value": 22,
+   "early": 21
+  },
+  "Band of Elvenskin": {
+   "value": 20,
+   "early": 27
+  },
+  "Belt of Strength": {
+   "value": 20,
+   "early": 37
+  },
+  "Eaglesong": {
+   "value": 20,
+   "early": 14
+  },
+  "Oblivion Staff": {
+   "value": 20,
+   "early": 19
+  },
+  "Robe of the Magi": {
+   "value": 20,
+   "early": 26
+  },
+  "Starforge": {
+   "value": 20,
+   "early": 6
+  },
+  "Vindicator's Axe": {
+   "value": 20,
+   "early": 6
+  },
+  "Blades of Attack": {
+   "value": 19,
+   "early": 33
+  },
+  "Eul's Scepter of Divinity": {
+   "value": 19,
+   "early": 26
+  },
+  "Gloves of Haste": {
+   "value": 19,
+   "early": 33
+  },
+  "Vitality Booster": {
+   "value": 19,
+   "early": 36
+  },
+  "Arcane Boots": {
+   "value": 18,
+   "early": 32
+  },
+  "Energy Booster": {
+   "value": 18,
+   "early": 19
+  },
+  "Fairy's Trinket": {
+   "value": 18,
+   "early": 23
+  },
+  "Mask of Madness": {
+   "value": 17,
+   "early": 33
+  },
+  "Arcane Blink": {
+   "value": 16,
+   "early": 5
+  },
+  "Force Boots": {
+   "value": 16,
+   "early": 8
+  },
+  "Hyperstone": {
+   "value": 16,
+   "early": 30
+  },
+  "Cloak": {
+   "value": 15,
+   "early": 25
+  },
+  "Chainmail": {
+   "value": 14,
+   "early": 31
+  },
+  "Mekansm": {
+   "value": 14,
+   "early": 19
+  },
+  "Orb of Venom": {
+   "value": 14,
+   "early": 20
+  },
+  "Quarterstaff": {
+   "value": 14,
+   "early": 25
+  },
+  "Talisman of Evasion": {
+   "value": 14,
+   "early": 23
+  },
+  "Meteor Hammer": {
+   "value": 13,
+   "early": 10
+  },
+  "Voodoo Mask": {
+   "value": 13,
+   "early": 18
+  },
+  "Assault Cuirass": {
+   "value": 12,
+   "early": 5
+  },
+  "Devil's Will": {
+   "value": 12,
+   "early": 3
+  },
+  "Elven Tunic": {
+   "value": 12,
+   "early": 5
+  },
+  "Gleipnir": {
+   "value": 12,
+   "early": 6
+  },
+  "Overwhelming Blink": {
+   "value": 12,
+   "early": 4
+  },
+  "Fluffy Hat": {
+   "value": 11,
+   "early": 31
+  },
+  "Ring of Health": {
+   "value": 11,
+   "early": 38
+  },
+  "Vladmir's Offering": {
+   "value": 11,
+   "early": 31
+  },
+  "Void Stone": {
+   "value": 11,
+   "early": 23
+  },
+  "Blitz Knuckles": {
+   "value": 10,
+   "early": 21
+  },
+  "Circlet": {
+   "value": 10,
+   "early": 23
+  },
+  "Mithril Hammer": {
+   "value": 10,
+   "early": 25
+  },
+  "Black King Bar": {
+   "value": 9,
+   "early": 6
+  },
+  "Crella's Crozier": {
+   "value": 9,
+   "early": 4
+  },
+  "Gauntlets of Strength": {
+   "value": 9,
+   "early": 20
+  },
+  "Mantle of Intelligence": {
+   "value": 9,
+   "early": 13
+  },
+  "Sage's Mask": {
+   "value": 9,
+   "early": 18
+  },
+  "Slippers of Agility": {
+   "value": 9,
+   "early": 12
+  },
+  "Book of the Dead": {
+   "value": 8,
+   "early": 3
+  },
+  "Boots of Bearing": {
+   "value": 8,
+   "early": 4
+  },
+  "Blink Dagger": {
+   "value": 7,
+   "early": 24
+  },
+  "Consecrated Wraps": {
+   "value": 7,
+   "early": 20
+  },
+  "Crown": {
+   "value": 7,
+   "early": 21
+  },
+  "Dagon": {
+   "value": 7,
+   "early": 10
+  },
+  "Ring of Basilius": {
+   "value": 7,
+   "early": 20
+  },
+  "Rod of Atos": {
+   "value": 7,
+   "early": 12
+  },
+  "Soul Ring": {
+   "value": 7,
+   "early": 18
+  },
+  "Swift Blink": {
+   "value": 7,
+   "early": 2
+  },
+  "Wind Lace": {
+   "value": 7,
+   "early": 26
+  },
+  "Wizard Hat": {
+   "value": 7,
+   "early": 14
+  },
+  "Crimson Guard": {
+   "value": 6,
+   "early": 6
+  },
+  "Headdress": {
+   "value": 6,
+   "early": 18
+  },
+  "Pelt of the Old Wolf": {
+   "value": 6,
+   "early": 16
+  },
+  "Radiance": {
+   "value": 6,
+   "early": 3
+  },
+  "Telescope": {
+   "value": 6,
+   "early": 2
+  },
+  "Boots of Speed": {
+   "value": 5,
+   "early": 5
+  },
+  "Chasm Stone": {
+   "value": 5,
+   "early": 10
+  },
+  "Pipe of Insight": {
+   "value": 5,
+   "early": 3
+  },
+  "Aether Lens": {
+   "value": 4,
+   "early": 11
+  },
+  "Ghost Scepter": {
+   "value": 4,
+   "early": 10
+  },
+  "Force Staff": {
+   "value": 3,
+   "early": 14
+  },
+  "Necronomicon": {
+   "value": 3,
+   "early": 14
+  },
+  "Ring of Protection": {
+   "value": 3,
+   "early": 16
+  },
+  "Solar Crest": {
+   "value": 3,
+   "early": 14
+  }
+ },
+ "souvenirs": {
+  "Dimensional Blade": 91,
+  "Xin's Flame": 82,
+  "Aether Echoes": 72,
+  "Nishai Totem": 66,
+  "Reverberating Gloves": 65,
+  "Rift Aid Kit": 64,
+  "Voodoo Staff": 61,
+  "Shopkeeper's Favor": 59,
+  "Rizzrak's Saw": 58,
+  "King's Pincer": 53,
+  "Axe": 50,
+  "Aggron's Lucky Tibia": 49,
+  "Aziyog Scythe": 48,
+  "Razzil's Midas Tonic": 47,
+  "Jaw of the Vile": 44,
+  "Olympian Gauntlets": 44,
+  "Frostburn Skull": 43,
+  "Nightsilver Glaive": 39,
+  "Veil of Avernus": 34,
+  "Fishing Pole": 31,
+  "Stormcrafter's Armor": 31,
+  "Phoenix Ash": 30,
+  "Staff of the Scion": 30,
+  "Ball of Light": 27,
+  "Admiral's Cutlass": 26,
+  "Lightning General's Hat": 26,
+  "Oyo Malt Draught": 25,
+  "Slyrak's Heart": 25,
+  "Strygwyr's Tooth": 25,
+  "Claszureme Cloak": 22,
+  "Gummy Vitamin": 22,
+  "Trample Claws": 16,
+  "Old Pebble": 12,
+  "Unicycle": 5
+ },
+ "augments": {
+  "Intrinsic Edge": {
+   "value": 94,
+   "best": [
+    "secondary stat bonus",
+    "attribute damage bonus"
+   ]
+  },
+  "Astral Step": {
+   "value": 84,
+   "best": [
+    "void mark damage",
+    "charge restore time",
+    "range"
+   ]
+  },
+  "Dissimilate": {
+   "value": 50,
+   "best": [
+    "damage",
+    "cooldown",
+    "mana cost"
+   ]
+  },
+  "Resonant Pulse": {
+   "value": 48,
+   "best": [
+    "damage",
+    "base damage barrier",
+    "cooldown"
+   ]
+  },
+  "Aether Remnant": {
+   "value": 45,
+   "best": [
+    "damage",
+    "cooldown",
+    "pull duration"
+   ]
+  }
+ },
+ "penalties": {
+  "strength": 78,
+  "agility": 50,
+  "intelligence": 45,
+  "all stats": 168,
+  "damage": 45,
+  "attack speed": 15,
+  "health": 2.7,
+  "mana": 1.3,
+  "spell amplification": 65,
+  "armor": 75,
+  "move speed": 8,
+  "shop item cost": 180
+ }
+}
